@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>유통 데일리 브리핑 | Retail Desk Brief</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --gov-bg: #ecfdf5;
+      --gov-text: #047857;
+      --dart-bg: #fef3c7;
+      --dart-text: #b45309;
+      --news-bg: #eff6ff;
+      --news-text: #1d4ed8;
+      --star: #f59e0b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 20px 16px;
+      border-bottom: 3px solid var(--primary);
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      font-size: 0.85rem;
+      color: #94a3b8;
+      margin-top: 2px;
+    }
+
+    .meta-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    main {
+      padding: 20px 16px 48px;
+    }
+
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tab-btn:hover {
+      border-color: #cbd5e1;
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--text);
+      color: #ffffff;
+      border-color: var(--text);
+    }
+
+    .tab-count {
+      margin-left: 5px;
+      font-size: 0.78rem;
+      opacity: 0.8;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .search-input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+    }
+
+    .tag-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tag-btn {
+      border: 1px solid var(--border);
+      background: #f9fafb;
+      color: #4b5563;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tag-btn.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .list-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .card:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+    }
+
+    .badge {
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.74rem;
+    }
+
+    .badge-gov { background: var(--gov-bg); color: var(--gov-text); }
+    .badge-dart { background: var(--dart-bg); color: var(--dart-text); }
+    .badge-news { background: var(--news-bg); color: var(--news-text); }
+
+    .source-text {
+      color: #374151;
+      font-weight: 600;
+    }
+
+    .date-text {
+      color: var(--muted);
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--muted);
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    .icon-btn:hover {
+      background: #f3f4f6;
+      color: var(--text);
+    }
+
+    .icon-btn.bookmarked {
+      color: var(--star);
+      border-color: #fde68a;
+      background: #fffbeb;
+      font-weight: 700;
+    }
+
+    .card-title {
+      display: block;
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      margin-bottom: 6px;
+      word-break: keep-all;
+    }
+
+    .card-title:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .card-summary {
+      font-size: 0.88rem;
+      color: #4b5563;
+      margin-bottom: 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mini-tag {
+      font-size: 0.74rem;
+      color: #64748b;
+      background: #f1f5f9;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 16px;
+      background: var(--card);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 600px) {
+      .brand h1 { font-size: 1.18rem; }
+      .card { padding: 14px; }
+      .card-title { font-size: 0.98rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-top">
+      <div class="brand">
+        <h1>유통 데일리 브리핑</h1>
+        <p>당국 브리핑 · 전자공시(DART) · 유통업계 속보 자동 수집</p>
+      </div>
+      <div class="meta-bar">
+        <span class="meta-pill" id="updatedAt">업데이트 확인 중...</span>
+        <span class="meta-pill" id="totalCount">총 0건</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="tabs" id="categoryTabs">
+        <button class="tab-btn active" data-cat="all">전체 <span class="tab-count" id="cnt-all">0</span></button>
+        <button class="tab-btn" data-cat="gov">당국 브리핑 <span class="tab-count" id="cnt-gov">0</span></button>
+        <button class="tab-btn" data-cat="dart">DART 공시 <span class="tab-count" id="cnt-dart">0</span></button>
+        <button class="tab-btn" data-cat="news">언론 뉴스 <span class="tab-count" id="cnt-news">0</span></button>
+        <button class="tab-btn" data-cat="saved">★ 북마크 <span class="tab-count" id="cnt-saved">0</span></button>
+      </div>
+
+      <div class="search-row">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="기업명, 키워드, 출처 검색 (예: 롯데, 백화점, 공정위, 편의점)"
+        />
+      </div>
+
+      <div class="tag-bar" id="tagBar"></div>
+    </section>
+
+    <div class="list-header">
+      <span id="resultStatus">불러오는 중...</span>
+      <span>항목 클릭 시 원문으로 이동</span>
+    </div>
+
+    <section class="cards" id="cardList"></section>
+  </main>
+
+  <script>
+    const STORAGE_KEY = "retail_brief_bookmarks_v1";
+
+    let allItems = [];
+    let currentCategory = "all";
+    let currentTag = "전체";
+    let searchQuery = "";
+    let bookmarks = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+
+    const CATEGORY_META = {
+      gov: { label: "당국 브리핑", cls: "badge-gov" },
+      dart: { label: "DART 공시", cls: "badge-dart" },
+      news: { label: "언론 뉴스", cls: "badge-news" },
+    };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function stripHtml(raw) {
+      if (!raw) return "";
+      const doc = new DOMParser().parseFromString(raw, "text/html");
+      return (doc.body.textContent || "").replace(/\s+/g, " ").trim();
+    }
+
+    function safeUrl(url) {
+      return /^https?:\/\//i.test(url) ? url : "#";
+    }
+
+    function formatDate(raw) {
+      if (!raw) return "";
+      if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
+      const d = new Date(raw);
+      if (isNaN(d.getTime())) return raw;
+      const kst = new Date(d.toLocaleString("en-US", { timeZone: "Asia/Seoul" }));
+      const mm = String(kst.getMonth() + 1).padStart(2, "0");
+      const dd = String(kst.getDate()).padStart(2, "0");
+      const hh = String(kst.getHours()).padStart(2, "0");
+      const mi = String(kst.getMinutes()).padStart(2, "0");
+      return `${mm}.${dd} ${hh}:${mi}`;
+    }
+
+    function parseTitleAndSource(item) {
+      let title = item.title || "";
+      let source = item.source || "";
+      if (item.category === "news" && title.includes(" - ")) {
+        const idx = title.lastIndexOf(" - ");
+        const media = title.slice(idx + 3).trim();
+        const headline = title.slice(0, idx).trim();
+        if (media && headline) {
+          title = headline;
+          source = `${media} (${source.replace("구글뉴스 · ", "")})`;
+        }
+      }
+      return { title, source };
+    }
+
+    function saveBookmarks() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...bookmarks]));
+      updateCounts();
+    }
+
+    function updateCounts() {
+      document.getElementById("cnt-all").textContent = allItems.length;
+      document.getElementById("cnt-gov").textContent = allItems.filter(i => i.category === "gov").length;
+      document.getElementById("cnt-dart").textContent = allItems.filter(i => i.category === "dart").length;
+      document.getElementById("cnt-news").textContent = allItems.filter(i => i.category === "news").length;
+      document.getElementById("cnt-saved").textContent = allItems.filter(i => bookmarks.has(i.link)).length;
+    }
+
+    function renderTags() {
+      const tagSet = new Set(["전체"]);
+      allItems.forEach(item => (item.tags || []).forEach(t => tagSet.add(t)));
+      const bar = document.getElementById("tagBar");
+      bar.innerHTML = [...tagSet].map(tag => `
+        <button class="tag-btn ${tag === currentTag ? "active" : ""}" data-tag="${escapeHtml(tag)}">
+          ${tag === "전체" ? "전체 업태" : "#" + escapeHtml(tag)}
+        </button>
+      `).join("");
+
+      bar.querySelectorAll(".tag-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          currentTag = btn.dataset.tag;
+          renderTags();
+          renderCards();
+        });
+      });
+    }
+
+    function renderCards() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = allItems.filter(item => {
+        if (currentCategory === "saved") {
+          if (!bookmarks.has(item.link)) return false;
+        } else if (currentCategory !== "all" && item.category !== currentCategory) {
+          return false;
+        }
+
+        if (currentTag !== "전체" && !(item.tags || []).includes(currentTag)) {
+          return false;
+        }
+
+        if (q) {
+          const hay = `${item.title} ${item.source} ${(item.tags || []).join(" ")} ${stripHtml(item.summary)}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("resultStatus").textContent = `표시된 기사 ${filtered.length}건`;
+      const container = document.getElementById("cardList");
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="empty-state">조건에 맞는 항목이 없습니다.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map((item, idx) => {
+        const meta = CATEGORY_META[item.category] || { label: "기타", cls: "badge-news" };
+        const { title, source } = parseTitleAndSource(item);
+        const cleanSummary = stripHtml(item.summary);
+        const showSummary = cleanSummary && cleanSummary !== item.title && !cleanSummary.startsWith(title);
+        const isSaved = bookmarks.has(item.link);
+        const dateStr = formatDate(item.published);
+
+        return `
+          <article class="card">
+            <div class="card-top">
+              <div class="card-meta">
+                <span class="badge ${meta.cls}">${meta.label}</span>
+                <span class="source-text">${escapeHtml(source)}</span>
+                ${dateStr ? `<span class="date-text">· ${escapeHtml(dateStr)}</span>` : ""}
+              </div>
+              <div class="card-actions">
+                <button class="icon-btn copy-btn" data-idx="${idx}">복사</button>
+                <button class="icon-btn bookmark-btn ${isSaved ? "bookmarked" : ""}" data-link="${escapeHtml(item.link)}">
+                  ${isSaved ? "★ 저장됨" : "☆ 북마크"}
+                </button>
+              </div>
+            </div>
+            <a class="card-title" href="${safeUrl(item.link)}" target="_blank" rel="noopener noreferrer">
+              ${escapeHtml(title)}
+            </a>
+            ${showSummary ? `<p class="card-summary">${escapeHtml(cleanSummary)}</p>` : ""}
+            <div class="card-tags">
+              ${(item.tags || []).map(t => `<span class="mini-tag">#${escapeHtml(t)}</span>`).join("")}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".bookmark-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const link = btn.dataset.link;
+          if (bookmarks.has(link)) bookmarks.delete(link);
+          else bookmarks.add(link);
+          saveBookmarks();
+          renderCards();
+        });
+      });
+
+      container.querySelectorAll(".copy-btn").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const item = filtered[Number(btn.dataset.idx)];
+          const { title } = parseTitleAndSource(item);
+          try {
+            await navigator.clipboard.writeText(`${title}\n${item.link}`);
+            btn.textContent = "복사됨";
+            setTimeout(() => { btn.textContent = "복사"; }, 1200);
+          } catch {
+            btn.textContent = "실패";
+          }
+        });
+      });
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allItems = Array.isArray(data.items) ? data.items : [];
+        document.getElementById("updatedAt").textContent = `업데이트: ${data.updated_at || "-"}`;
+        document.getElementById("totalCount").textContent = `총 ${allItems.length}건`;
+        updateCounts();
+        renderTags();
+        renderCards();
+      } catch (err) {
+        document.getElementById("resultStatus").textContent = "데이터를 불러오지 못했습니다.";
+        document.getElementById("cardList").innerHTML = `
+          <div class="empty-state">
+            data.json을 읽는 중 오류가 발생했습니다. (${escapeHtml(err.message)})<br/>
+            저장소에 data.json 파일이 있는지 확인해 주세요.
+          </div>
+        `;
+      }
+    }
+
+    document.getElementById("categoryTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentCategory = btn.dataset.cat;
+      renderCards();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderCards();
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
