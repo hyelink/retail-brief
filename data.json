@@ -1,7 +1,493 @@
 {
-  "updated_at": "2026-12-30 17:03 KST",
-  "count": 54,
+  "updated_at": "2026-12-30 17:21 KST",
+  "count": 98,
   "items": [
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "'26.11월 산업활동동향 및 평가",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080406",
+      "published": "2026-12-30 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "2027년 원/위안 직거래시장 시장조성자 선정",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080410",
+      "published": "2026-12-30 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "'26년 하반기 공급망안정화 선도사업자 선정 결과",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080398",
+      "published": "2026-12-29 15:11:09.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "국민에게 더 가까이, 일상은 더 편리하게 대국민 체감형 서비스 선정",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080380",
+      "published": "2026-12-29 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "현장과 정부를 잇는 민생대전환위원회 설치",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080389",
+      "published": "2026-12-29 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "2027년 국고채 발행계획 및 국채시장 정책방향",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080393",
+      "published": "2026-12-29 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "靑, 「월급방위대」 1호 과제로 「물가를 반영한 소득세 과표구간 합리적 개편 및 식대 비과세 상향」 발표",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080394",
+      "published": "2026-12-29 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "\"알차게 배우고 마음껏 누볐습니다\"",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080359",
+      "published": "2026-12-28 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "주가 누르기 방지 제도를 우회하지 못하도록 적용 제외요건, 납세자 반증 인정 사유 등을 엄격하고 객관적으로 정하겠습니다.",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080361",
+      "published": "2026-12-28 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "\"민생침해에는 단호하게, 국민의 불편에는 한발 먼저!\"...도전과 선제적 대응으로 빛난 적극행정 주역들",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080362",
+      "published": "2026-12-28 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "2026년 3/4분기 실질 지역내총생산(GRDP)",
+      "link": "https://mods.go.kr/board.es?mid=a10301130300&act=view&bid=243&list_no=448695",
+      "published": "202612271922",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "2026년 3/4분기 실질 지역내총생산(GRDP)\n\n□ (시도) 충북, 경기 등 11개 시도의 지역내총생산은 전년동기대비 증가한 반면, 울산, 대전 등 5개 시도는 감소\n‧충북(17.6%) : 광업‧제조업(35.2%),기타(전기‧가스)(11.6%)\n‧경기(7.4%) : 광업‧제조업(13.3%),서비스업(2.7%)\n‧울산(-5.7%) : 광업‧제조업(-6.6"
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "2026년 11월 산업활동동향",
+      "link": "https://mods.go.kr/board.es?mid=a10301050100&act=view&bid=216&list_no=448740",
+      "published": "202612300744",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "□ (생산) 전산업 생산은 광공업(-0.2%)*에서 생산이 줄었으나, 서비스업(1.0%)**에서 생산이 늘어 전월대비 0.6% 증가\n\n    * 반도체, 자동차 등에서 감소\n   ** 도소매, 운수·창고 등에서 증가\n\n□ (소비) 소매판매는 음식료품, 승용차 등에서 판매가 줄어 전월대비 1.8% 감소\n \n□ (투자) 설비투자는 기계류는 보합이나, 운송장비에"
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "최근 경기순환기의 기준순환일 설정",
+      "link": "https://mods.go.kr/board.es?mid=a10301050100&act=view&bid=216&list_no=448737",
+      "published": "202612300616",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "[최근 경기순환기의 기준순환일 설정]\n\n○ 제12순환기의 경기정점으로 2022년 9월을 잠정 설정\n\n※ 자세한 사항은 첨부한 보도자료를 참조하시기 바랍니다."
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "「신규 통계등록부  구축 및 서비스 개시」보도자료",
+      "link": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448432",
+      "published": "202612221514",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "\"국가데이터처, '고령자, 사망자, 주택소유자 통계등록부 3종 신규 구축 및 서비스 개시\"\n\n국가데이터처는 인구구조의 급격한 변화, 자살예방, 부동산 등 사회적 요구에 선제적으로 대응하기 위해 「고령자통계등록부」, 「사망자통계등록부」, 「주택소유자통계등록부」 3종의 신규 통계등록부를 구축하고 12월29일(화)부터 통계데이터센터(SDC)를 통해 제공한다.\n\n"
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "&#x27;26년 3/4분기 『생활인구』 산정 결과",
+      "link": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448698",
+      "published": "202612281020",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "'26년 3/4분기 『생활인구』 산정 결과 입니다.\n\n○ (내용요약)\n     ▷ (현황) 89개 인구감소지역 전체의 생활인구는 '26.7월 약 2,802명, 8월 약 3,252만명, 9월 약 3,169만명  \n         → 전년동월 대비 3개월 모두 7월은 약 81만명, 8월은 약 35만명, 9월은 약 655만명으로 중가\n           7~8월"
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "2025년 지역소득(잠정)",
+      "link": "https://mods.go.kr/board.es?mid=a10301130300&act=view&bid=243&list_no=448694",
+      "published": "202612271919",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "2025년 지역소득(잠정)\n\n□ (생산규모) 2025년 전국 지역내총생산(명목)은 2,680조원으로 전년대비 112조원(4.4%) 증가\n  ○ 경기(701조원), 서울, 충남 순으로 크게 나타났으며, 세종(18조원), 제주, 광주 순으로 작게 나타났음\n\n □ (실질 성장률) 2025년 전국 지역내총생산(실질)은 제조업, 보건·사회복지업, 금융·보험업 등의 "
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "한국데이터원 설립 본격화,  관계기관 실무협력 착수",
+      "link": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448696",
+      "published": "202612280806",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "한국데이터원 설립 본격화, 관계기관 실무협력 착수  \n- 한국통계정보원‧한국통계진흥원 통합을 위한 세부방안 수립 착수\n- 조직‧인력‧재정‧통합시스템 등 주요 분야별 검토체계 마련\n\n국가데이터처(처장 안형준)는 12월 28일(월) 한국통계정보원 및 한국통계진흥원 실무자, 기관 통합 컨설팅 용역진과 함께 한국데이터원 설립을 위한 실무분과 착수회의를 개최했다.\n"
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "2025년 기준 경제총조사 결과(잠정)",
+      "link": "https://mods.go.kr/board.es?mid=a10301090600&act=view&bid=10920&list_no=448597",
+      "published": "202612241411",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "□ 전체 사업체 수 및 종사자 수 현황\n\n○ 2025년 전체 사업체 수는 638만개로 2020년(603만 2천개)에 비해 34만 8천개(5.8%) 증가 \n\n ○ 2025년 전체 종사자 수는 2,588만 6천명으로 2020년(2,481만 3천명)에 비해 107만 2천명(4.3%) 증가\n\n□ 2020년 대비 산업별 사업체 수 및 종사자 수 증감\n\n ○ 산업별 "
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "2025년 프랜차이즈(가맹점)통계 결과(잠정)",
+      "link": "https://mods.go.kr/board.es?mid=a10301120200&act=view&bid=240&list_no=448457",
+      "published": "202612231547",
+      "tags": [
+        "F&B·식품",
+        "정책·통계"
+      ],
+      "summary": "2025년 프랜차이즈(가맹점)통계 결과(잠정) 보도자료 입니다. \n\n◇ 프랜차이즈 가맹점수는 35만 9천개로 전년 대비 3.3% 증가\n◇ 종사자수는 103만 8천명으로 7.1% 감소, 가맹점당 종사자수는 10.1% 감소\n◇ 매출액은 125조 1천억원으로 2.4% 증가, 가맹점당 매출액은 0.9% 감소\n\n※ 자세한 사항은 첨부된 파일을 참조하여 주시기 바랍니"
+    },
+    {
+      "category": "gov",
+      "source": "국가데이터처",
+      "title": "한국의 사회동향 2026",
+      "link": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448448",
+      "published": "202612231403",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "Ⅰ. 인구, 가구·가족, 주거 영역\n    1. 최근 출생아 수 및 출산율 반등의 인구학적 요인 분석\n    2. 가족 돌봄 현황과 추세, 미래\n    3. 1인 가구 증가에 따른 주거실태 변화와 주거격차\n    4. 대도시권 통근 여건과 주거환경의 관계 분석\n\nⅡ. 소득·소비·자산, 노동, 여가 영역\n    1. 자산불평등 현황과 세대 간 이전 효과\n  "
+    },
+    {
+      "category": "gov",
+      "source": "KOSIS 월간동향",
+      "title": "인구동향 ( 6 )",
+      "link": "http://kosis.kr/rss/trend_rss.jsp?menuId=A",
+      "published": "",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "<table><tr><td width=\"250\"><a href=\"http://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1B26001_A01&amp;vw_cd=&amp;list_id=A&amp;scrId=&amp;seqNo=&amp;lang_mode=ko&amp;obj_var_id=&amp;itm_id=&"
+    },
+    {
+      "category": "gov",
+      "source": "KOSIS 월간동향",
+      "title": "고용동향 ( 14 )",
+      "link": "http://kosis.kr/rss/trend_rss.jsp?menuId=B",
+      "published": "",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "<table><tr><td width=\"250\"><a href=\"http://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1DA7001S&amp;vw_cd=&amp;list_id=B&amp;scrId=&amp;seqNo=&amp;lang_mode=ko&amp;obj_var_id=&amp;itm_id=&amp"
+    },
+    {
+      "category": "gov",
+      "source": "KOSIS 월간동향",
+      "title": "산업활동동향 ( 2 )",
+      "link": "http://kosis.kr/rss/trend_rss.jsp?menuId=D",
+      "published": "",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": "<table><tr><td width=\"250\"><a href=\"http://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1G18008&amp;vw_cd=&amp;list_id=D&amp;scrId=&amp;seqNo=&amp;lang_mode=ko&amp;obj_var_id=&amp;itm_id=&amp;"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "[보도참고] 식약처, 합성 펩타이드·마이크로니들 등 의약품 품질자료 작성 방법 안내",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50645",
+      "published": "Tue, 29 Dec 2026 23:16:21 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "[보도참고] 식약처, 합성 펩타이드·마이크로니들 등 의약품 품질자료 작성 방법 안내"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "[보도자료] 식약처, 복합제네릭 신속 개발 돕는 동등성 가이드라인 발간",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50644",
+      "published": "Tue, 29 Dec 2026 23:13:16 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "[보도자료] 식약처, 복합제네릭 신속 개발 돕는 동등성 가이드라인 발간"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50643",
+      "published": "Tue, 29 Dec 2026 22:43:10 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "축산물 현장 부담은 낮추고, 안전기준은 높인다"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "[보도참고] 식약처, 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50642",
+      "published": "Tue, 29 Dec 2026 22:41:13 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "[보도참고] 식약처, 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "청소년·청년의 참신한 시선으로 ‘마약제로 대한민국’ 우수사례 확산",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50641",
+      "published": "Tue, 29 Dec 2026 06:58:36 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "청소년·청년의 참신한 시선으로 ‘마약제로 대한민국’ 우수사례 확산"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "AI가짜의사에 속지마세요!식약처 온라인 AI 생성 영상형 광고 365건 적발",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "published": "Tue, 29 Dec 2026 01:03:24 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "AI가짜의사에 속지마세요!식약처 온라인 AI 생성 영상형 광고 365건 적발"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "12월 31일, GMO 완전표시제 시행",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50639",
+      "published": "Mon, 28 Dec 2026 22:58:43 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "12월 31일, GMO 완전표시제 시행"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "해썹인증원, UAE 할랄인증기관으로 인정",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50638",
+      "published": "Mon, 28 Dec 2026 22:55:01 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "해썹인증원, UAE 할랄인증기관으로 인정"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "[보도참고] ‘덜 짠’, ‘덜 단’ 표시, 이렇게 해보세요",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50637",
+      "published": "Mon, 28 Dec 2026 22:53:31 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "[보도참고] ‘덜 짠’, ‘덜 단’ 표시, 이렇게 해보세요"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "[보도참고] 카드뮴 초과 검출된 수입 데침 고사리 회수 조치",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50636",
+      "published": "Mon, 28 Dec 2026 08:52:27 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "[보도참고] 카드뮴 초과 검출된 수입 데침 고사리 회수 조치"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "농식품부 장관, 무주군 농어촌 기본소득 및  신활력플러스 사업 추진상황 현장점검",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582787/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:12:46 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "송미령 농림축산식품부(이하 ‘농식품부’) 장관은 12월 30일(수) 오후, 농어촌 기본소득 시범사업(이하 ‘기본소득’) 시행 지역인 무주군 적상면에서 현장 간담회를 개최하여 기본소득 추진상황과 지역사회에 나타난 변화에 대해 이야기를 나누는 시간을 가졌다.   간담회가 열린 ‘오색단풍이야기센터’는 농식품부 ‘농촌중심지활성화’ 사업을 통해 '22년 설립된 곳으"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "우리술의 역사와 문화를 한 권에 담은 ‘한국의 술’ 발간",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582786/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:11:11 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)와 한식진흥원(이사장 이규민)은 우리술의 역사와 문화, 양조기술, 산업의 현재와 미래를 종합적으로 담은 총서 ‘한국의 술’을 국·영문판으로 발간하고, 12월 30일 한식진흥원에서 발간 기념 간담회를 개최하였다.   농식품부와 한식진흥원은 한식의 문화적 가치를 계승·발전시키고 국내외에 널리 알리기 위해 주요 한식"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "어려운 내수 여건에도  ‘코리아 그랜드 페스티벌’로 소비 활성화 온기 확산",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582779/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:00:57 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "중소벤처기업부(장관 이소영, 이하 중기부)는 지난 10월 29일(목)부터 11월 15일(일)까지* 18일간 전국에서 열린 대한민국 최대 규모 소비축제인 ‘제2회 코리아 그랜드 페스티벌(이하 코그페)’이 국민의 높은 관심과 참여 속에 성공적으로 마무리되었다고 밝혔다.   * 코리아 수산 페스타(~11.29), 농축산물 할인지원(~12.2)은 본 행사 종료 이"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "100년 만의 쌀 검사 혁신, AI로 낱알 판독 5~10초 만에 끝낸다.",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582785/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:10:04 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "국립농산물품질관리원(원장 김철, 이하 ‘농관원’) 시험연구소는 1915년부터 100년 넘게 사람의 눈과 경험에만 의존해 온 쌀 품위검사의 패러다임을 바꿀 인공지능(AI) 기반 ‘쌀 품위판정기’를 국산 기술로 개발했다고 밝혔다. 그동안 육안 계측 결과 확인용으로 사용해 온 일본산 외산 장비를 대체하고, 정부관리양곡 검사의 본격적인 과학화 시대를 열기 위한 것"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "반려동물 양육 가구 30% 시대, 그린바이오에서 질병 예방·치료의 해법 찾는다",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582784/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:08:37 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "우리나라 반려동물 양육 가구 비율이 29.2%로 늘었다. 10가구 중 3가구가 반려동물과 함께 살아가고 있는 셈이다. 반려동물의 건강이 우리 삶에서 점점 중요한 비중을 차지하고 있다. 이와 관련하여, 동물의 건강한 노후를 돕는 치료제부터 전염병을 예방하는 식물백신까지, 그린바이오 기술이 동물의 건강을 지키는 새로운 해법으로 주목받고 있다.   * 2025년"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "제3회 반려동물행동지도사 167명 최종 합격",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582783/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:05:54 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 2026년도 제3회 반려동물행동지도사 자격시험 최종 합격자 167명(1급 4명, 2급 163명)을 발표하였다.   반려동물행동지도사는  반려동물의 행동 분석 및 평가, 행동교정 및 훈련, 보호자 교육 등을 수행하는 전문인력으로, 반려동물 양육인구 증가에 따라 성숙한 반려동물 문화를 조성하고, 전문성을 갖춘 "
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "식물 유래 원료를 활용한 수면 음료·젤리로 국내외 시장 확장",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582782/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:04:42 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 농식품 분야 우수 벤처창업 기업을 발굴·홍보하기 위해 이달의 에이(A)-벤처스* 제92호 기업으로 주식회사 로맨시브(대표 이수현, 이하 ‘로맨시브’)를 선정하였다.    * 농업(agriculture) 분야 ‘어벤저스’라는 의미로, 최고의 벤처·창업 기업을 지칭(’19.5~)   로맨시브는 수면 음료·젤리 "
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "가축분뇨로 전기를 생산한다... 한국남동발전 여수발전본부 고체연료 상업발전 개시",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582781/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:03:40 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 12월 30일, 전남 여수시 소재 한국남동발전 여수발전본부 2호기에서 가축분뇨 고체연료를 활용한 상업발전을 개시한다고 밝혔다.   이번 상업발전은 가축분뇨 고체연료가 시험연소 단계를 넘어 대형 발전소의 상업용 발전연료로 활용되는 계기로, 가축분뇨의 안정적인 처리 기반을 확충하는 동시에 발전 분야의 석탄 사용"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "’27년에도 든든하게, 농식품부가 농업용 면세유 구입비 431억 원을 지원합니다",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582780/artclView.do",
+      "published": "Wed, 30 Dec 2026 09:02:29 +0900",
+      "tags": [
+        "백화점·면세",
+        "F&B·식품"
+      ],
+      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 올해에 이어서 ’27년에도 농업용 면세유에 대한 유가연동보조금을 지원한다고 밝혔다.   농식품부는 올해 중동전쟁으로 인해 높아진 농업인의 유류비 부담 완화를 위하여 농업용 면세유 유가연동보조금 1,282억 원을 지원하고 있다. 그러나 12월 28일 기준으로 면세유 가격이 중동전쟁 이전보다 경유는 20.9%,"
+    },
+    {
+      "category": "gov",
+      "source": "농림축산식품부",
+      "title": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실!",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582767/artclView.do",
+      "published": "Tue, 29 Dec 2026 09:46:43 +0900",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 12월 29일 서울 과학기술컨벤션센터에서「2026년 농촌창업 네트워크 성과공유회」를 개최한다고 밝혔다.   농식품부는 지난 3월 18일 농촌 창업가들이 서로 소통하고 정보를 나누며, 자발적인 협력을 통해 새로운 사업 기회를 발굴하는 등 농촌창업 분위기를 더욱 확산하기 위해「농촌창업 네트워크」를 공식 출범하였"
+    },
+    {
+      "category": "dart",
+      "source": "DART · CJ제일제당",
+      "title": "[CJ제일제당] 증권신고서(채무증권)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000868",
+      "published": "2026-12-30",
+      "tags": [
+        "유통일반"
+      ],
+      "summary": "접수번호 20261230000868 공시 원문"
+    },
     {
       "category": "news",
       "source": "구글뉴스 · 유통업계",
@@ -17,6 +503,17 @@
     {
       "category": "news",
       "source": "구글뉴스 · 유통업계",
+      "title": "[유통결산①] 유통업계, 생존 공식 다시 쓴다…내년이 기대되는 이유 - 투데이신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUVJQUVFqTU5TSGVwcGVxblYxdENHRDdtckUyS0dwX1pabDJCRy1HSlJheUNVaktWWHB0My1WSHoyLXFzaU5TaUx4Wk5aWWQzSTFta09nVHFMNEtqMnlQd044Z1prWFBDeTNv0gFvQVVfeXFMTXExRTBXcEhnSllMMUFiZ2d1OUFTekdRSkUtVXZDWlBHVTNzQzFhVnF4QnUzdVVZWlRXUEFvWXIxWkZfcjZ5Vjc4VWtyUGRvVjFKRl9DdE9FQWZPRUd4Q29NeHdVY3dtQVBvNmsxNWdV?oc=5",
+      "published": "Wed, 30 Dec 2026 00:24:34 GMT",
+      "tags": [
+        "유통일반"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUVJQUVFqTU5TSGVwcGVxblYxdENHRDdtckUyS0dwX1pabDJCRy1HSlJheUNVaktWWHB0My1WSHoyLXFzaU5TaUx4Wk5aWWQzSTFta09nVHFMNEtqMnlQd044Z1prWFBDeTNv0gFvQV"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 유통업계",
       "title": "공정위, 유통업계 납품업체 비용 부담 공개…신라면세점 수수료율 50.23% - 뉴시안",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BckQxcGJrVklfNEJodHZrdWYzNmJzTW1NU3hIZEJXWTNrVE9ZQmNjb3JvX0p0TVF3bF8zdGpvcjdjcTVEYmxFQnF3S2E0czVsRHFtaXNycWJESE5KY0ZBMHdnSmVXRXotNHMyag?oc=5",
       "published": "Wed, 30 Dec 2026 06:39:24 GMT",
@@ -25,17 +522,6 @@
         "정책·통계"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1BckQxcGJrVklfNEJodHZrdWYzNmJzTW1NU3hIZEJXWTNrVE9ZQmNjb3JvX0p0TVF3bF8zdGpvcjdjcTVEYmxFQnF3S2E0czVsRHFtaXNycWJESE5KY0ZBMHdnSmVXRXotNHMyag?oc="
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 유통업계",
-      "title": "[유통결산①] 유통업계, 생존 공식 다시 쓴다…내년이 기대되는 이유 - 투데이신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUVJQUVFqTU5TSGVwcGVxblYxdENHRDdtckUyS0dwX1pabDJCRy1HSlJheUNVaktWWHB0My1WSHoyLXFzaU5TaUx4Wk5aWWQzSTFta09nVHFMNEtqMnlQd044Z1prWFBDeTNv0gFvQVVfeXFMTXExRTBXcEhnSllMMUFiZ2d1OUFTekdRSkUtVXZDWlBHVTNzQzFhVnF4QnUzdVVZWlRXUEFvWXIxWkZfcjZ5Vjc4VWtyUGRvVjFKRl9DdE9FQWZPRUd4Q29NeHdVY3dtQVBvNmsxNWdV?oc=5",
-      "published": "Wed, 30 Dec 2026 00:24:34 GMT",
-      "tags": [
-        "유통일반"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUVJQUVFqTU5TSGVwcGVxblYxdENHRDdtckUyS0dwX1pabDJCRy1HSlJheUNVaktWWHB0My1WSHoyLXFzaU5TaUx4Wk5aWWQzSTFta09nVHFMNEtqMnlQd044Z1prWFBDeTNv0gFvQV"
     },
     {
       "category": "news",
@@ -64,6 +550,17 @@
     {
       "category": "news",
       "source": "구글뉴스 · 유통업계",
+      "title": "의약품유통업계 편의점 상비약 확대에 불편한 시선을 보내는 이유는? - 의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZ0p3UkI0QzZTUThLRVE5VjZId0duSXJwV1FJQmYzRFhqUmk5VnQ5a2RtZk0xalVGemZlaXdwcVNLdXJMbDNxenYxWG1DVHJhV05uR3FOSDJMNmlTUHotV1lTRFBMNHV5aEE?oc=5",
+      "published": "Tue, 29 Dec 2026 21:00:00 GMT",
+      "tags": [
+        "마트·편의점"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZ0p3UkI0QzZTUThLRVE5VjZId0duSXJwV1FJQmYzRFhqUmk5VnQ5a2RtZk0xalVGemZlaXdwcVNLdXJMbDNxenYxWG1DVHJhV05uR3FOSDJMNmlTUHotV1lTRFBMNHV5aEE?oc=5\" "
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 유통업계",
       "title": "온라인 매출 늘며 유통업계 11월 성장…대형마트·백화점은 부진 - 이지경제",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyUXJZRnY0T3IzcVhEZE0zbnBDbGN4SUs5NnZ0XzFVRVFiNlRYTG41RUdYeXBvUWdsRkpCZmhCNU5odHVHVGhNMk0zbng0YkFheGIybHprenhlZE1fRTRpck5qVWZDeHRPeGpWbE1B?oc=5",
       "published": "Wed, 30 Dec 2026 02:31:54 GMT",
@@ -76,24 +573,13 @@
     {
       "category": "news",
       "source": "구글뉴스 · 유통업계",
-      "title": "의약품유통업계 편의점 상비약 확대에 불편한 시선을 보내는 이유는? - 의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZ0p3UkI0QzZTUThLRVE5VjZId0duSXJwV1FJQmYzRFhqUmk5VnQ5a2RtZk0xalVGemZlaXdwcVNLdXJMbDNxenYxWG1DVHJhV05uR3FOSDJMNmlTUHotV1lTRFBMNHV5aEE?oc=5",
-      "published": "Tue, 29 Dec 2026 21:00:00 GMT",
+      "title": "방일 한국인 1000만 시대…식품·유통업계, 日 인기 간식 모시기 경쟁 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHVOd0tyQjBhQVRsTHZkTzMwSm00SVRFeFctOFRpaGF5OXlOQmRLWGxCTlFNRFMwZjJXanl6ajREMWo5dXpTb3c3bVhLRUxza0wySTZRY0FuSmdFZkYzX19pYTEzaEZ3U2JOVW54X3RnRkM0UGF1ZThZajRGQXVxaw?oc=5",
+      "published": "Wed, 30 Dec 2026 02:34:15 GMT",
       "tags": [
-        "마트·편의점"
+        "F&B·식품"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZ0p3UkI0QzZTUThLRVE5VjZId0duSXJwV1FJQmYzRFhqUmk5VnQ5a2RtZk0xalVGemZlaXdwcVNLdXJMbDNxenYxWG1DVHJhV05uR3FOSDJMNmlTUHotV1lTRFBMNHV5aEE?oc=5\" "
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 유통업계",
-      "title": "‘붉은 양의 해’ 앞둔 유통업계, 복·행운 더했다…신년 마케팅 총력 - 한국아이닷컴",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcm5IX0lPS29Hd3N1ekZaMC1UNTB6Z25VWWNHbGJ3WXhpMTNOVkkxT3NMS0dFVUxUYWo2eF9WUXhKQXU3YTY0WDhHMkJaWjJfRUVDNzFoaEtOUkdOa0JFc0JDaF9kZ2FsMUxFd3RBNNIBb0FVX3lxTFBzcm5IX0lPS29Hd3N1ekZaMC1UNTB6Z25VWWNHbGJ3WXhpMTNOVkkxT3NMS0dFVUxUYWo2eF9WUXhKQXU3YTY0WDhHMkJaWjJfRUVDNzFoaEtOUkdOa0JFc0JDaF9kZ2FsMUxFd3RBNA?oc=5",
-      "published": "Wed, 30 Dec 2026 06:09:37 GMT",
-      "tags": [
-        "유통일반"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcm5IX0lPS29Hd3N1ekZaMC1UNTB6Z25VWWNHbGJ3WXhpMTNOVkkxT3NMS0dFVUxUYWo2eF9WUXhKQXU3YTY0WDhHMkJaWjJfRUVDNzFoaEtOUkdOa0JFc0JDaF9kZ2FsMUxFd3RBNN"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHVOd0tyQjBhQVRsTHZkTzMwSm00SVRFeFctOFRpaGF5OXlOQmRLWGxCTlFNRFMwZjJXanl6ajREMWo5dXpTb3c3bVhLRUxza0wySTZRY0FuSmdFZkYzX19pYTEzaEZ3U2JOVW54X3"
     },
     {
       "category": "news",
@@ -519,13 +1005,14 @@
     {
       "category": "news",
       "source": "구글뉴스 · 식품업계",
-      "title": "내일부터 GMO 완전표시제 시행…식품업계 원가 관리 새 변수로 - 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcTJzUzh2Z2dyVXh2NkkwYVdaWGhFOXV5OWdvMS04RnJMQTFyeGE3MlhudER4bUZzVEtEekppVkJxTlJ5ODFqMDZuTFp6NkhpdzRtczlMN0VOUQ?oc=5",
-      "published": "Wed, 30 Dec 2026 06:16:48 GMT",
+      "title": "[이슈+] 콜센터업체 1곳 해킹에 식품업계 줄피해…뷰티업계도 확인중 - 비즈트리뷴",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BNm03QUhOLS1aV0dFM2hSSzlEeUFmS2Z2MGtYdy1KS3VzQ0dicmQ5VTJCdGtrU096enBHNGJtdmxDZXRCRjBsYXF4Yy1MVGJWaGNwOEhqNDQxVDJKbnlURjhzX2NYLVlGTjR6MU5tMVU?oc=5",
+      "published": "Wed, 30 Dec 2026 08:10:28 GMT",
       "tags": [
-        "F&B·식품"
+        "F&B·식품",
+        "패션·뷰티"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcTJzUzh2Z2dyVXh2NkkwYVdaWGhFOXV5OWdvMS04RnJMQTFyeGE3MlhudER4bUZzVEtEekppVkJxTlJ5ODFqMDZuTFp6NkhpdzRtczlMN0VOUQ?oc=5\" target=\"_blank\">내일부터 "
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1BNm03QUhOLS1aV0dFM2hSSzlEeUFmS2Z2MGtYdy1KS3VzQ0dicmQ5VTJCdGtrU096enBHNGJtdmxDZXRCRjBsYXF4Yy1MVGJWaGNwOEhqNDQxVDJKbnlURjhzX2NYLVlGTjR6MU5tMV"
     },
     {
       "category": "news",
