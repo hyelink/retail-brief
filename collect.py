@@ -10,14 +10,35 @@ import requests
 KST = ZoneInfo("Asia/Seoul")
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RetailBriefBot/1.0)"}
 
-# 1. 부처 공식 RSS (각 부처 홈페이지 'RSS 안내'에서 확인한 URL 입력)
+# 1. 부처·기관 공식 RSS
 MINISTRY_RSS_FEEDS = [
-    # 예시: {"source": "산업통상부", "url": "부처 홈페이지에서 복사한 공식 RSS 주소"},
-    # 예시: {"source": "식품의약품안전처", "url": "부처 홈페이지에서 복사한 공식 RSS 주소"},
-    # 예시: {"source": "농림축산식품부", "url": "부처 홈페이지에서 복사한 공식 RSS 주소"},
+    {
+        "source": "재정경제부",
+        "url": "https://mofe.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000028",
+    },
+    {
+        "source": "국가데이터처",
+        "url": "https://mods.go.kr/board.es?mid=a10301010000&bid=a103010100&act=rss",
+    },
+    {
+        "source": "KOSIS 월간동향",
+        "url": "https://kosis.kr/rss/trend_rss.jsp",
+    },
+    {
+        "source": "식품의약품안전처",
+        "url": "https://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021",
+    },
+    {
+        "source": "농림축산식품부",
+        "url": "https://www.mafra.go.kr/bbs/home/792/rssList.do?row=50",
+    },
+    {
+        "source": "산업통상부",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c#rss",
+    },
 ]
 
-# 2. 구글 뉴스 키워드 목록 (출입처·이슈에 맞게 자유롭게 수정)
+# 2. 구글 뉴스 키워드 목록
 GOOGLE_NEWS_KEYWORDS = [
     "유통업계",
     "백화점 매출",
@@ -28,20 +49,21 @@ GOOGLE_NEWS_KEYWORDS = [
     "공정거래위원회 유통",
 ]
 
-# 3. DART 공시 관심 기업명 (DART_API_KEY 등록 시 자동 필터링)
+# 3. DART 공시 관심 기업명 (출입처에 맞게 추가/삭제)
 DART_WATCHLIST = [
     "롯데쇼핑", "신세계", "현대백화점", "이마트", "BGF리테일", "GS리테일",
-    "CJ제일제당", "농심", "오뚜기", "롯데칠성", "교촌에프앤비", "한섬", "아모레퍼시픽",
+    "CJ제일제당", "농심", "오뚜기", "롯데칠성", "교촌에프앤비", "한섬",
+    "아모레퍼시픽", "LG생활건강", "신세계인터내셔날", "에이피알", "F&F",
 ]
 
 # 4. 업태 자동 태깅 규칙
 TAG_RULES = {
     "백화점·면세": ["백화점", "면세", "롯데백화점", "신세계", "현대백화점"],
-    "마트·편의점": ["마트", "이마트", "롯데마트", "편의점", "CU", "GS25", "세븐일레븐"],
-    "이커머스": ["이커머스", "쿠팡", "네이버", "알리", "테무", "SSG", "컬리", "무신사"],
-    "F&B·식품": ["식품", "음료", "치킨", "커피", "프랜차이즈", "식약처", "농식품부", "외식"],
-    "패션·뷰티": ["패션", "뷰티", "화장품", "올리브영", "한섬", "유니클로", "아모레"],
-    "정책·통계": ["공정위", "공정거래위원회", "산업통상", "국가데이터처", "물가", "소비자원"],
+    "마트·편의점": ["마트", "이마트", "롯데마트", "편의점", "CU", "GS25", "세븐일레븐", "BGF", "GS리테일"],
+    "이커머스": ["이커머스", "쿠팡", "네이버", "알리", "테무", "SSG", "컬리", "무신사", "온라인쇼핑"],
+    "F&B·식품": ["식품", "음료", "치킨", "커피", "프랜차이즈", "식약처", "식품의약품안전처", "농림축산식품부", "외식", "농심", "오뚜기", "교촌"],
+    "패션·뷰티": ["패션", "뷰티", "화장품", "올리브영", "한섬", "유니클로", "아모레", "LG생활건강", "에이피알", "F&F"],
+    "정책·통계": ["공정위", "공정거래위원회", "산업통상", "국가데이터처", "재정경제부", "KOSIS", "물가", "소비자원", "소매판매"],
 }
 
 
@@ -53,7 +75,7 @@ def detect_tags(text: str) -> list[str]:
 def fetch_rss_items(url: str, category: str, source_name: str, limit: int = 10) -> list[dict]:
     items = []
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp = requests.get(url, headers=HEADERS, timeout=20)
         resp.raise_for_status()
         feed = feedparser.parse(resp.content)
         for entry in feed.entries[:limit]:
@@ -80,36 +102,46 @@ def fetch_rss_items(url: str, category: str, source_name: str, limit: int = 10) 
 def fetch_dart_disclosures() -> list[dict]:
     api_key = os.environ.get("DART_API_KEY", "").strip()
     if not api_key:
+        print("[INFO] DART_API_KEY 미등록 - DART 수집 건너뜀")
         return []
 
     today = datetime.now(KST)
     bgn_de = (today - timedelta(days=3)).strftime("%Y%m%d")
     url = "https://opendart.fss.or.kr/api/list.json"
-    params = {"crtfc_key": api_key, "bgn_de": bgn_de, "page_count": 100}
 
     items = []
     try:
-        resp = requests.get(url, params=params, timeout=15)
-        resp.raise_for_status()
-        data = resp.json()
-        if data.get("status") != "000":
-            return []
-        for row in data.get("list", []):
-            corp = row.get("corp_name", "")
-            if not any(target in corp for target in DART_WATCHLIST):
-                continue
-            rcept_no = row.get("rcept_no", "")
-            report_nm = row.get("report_nm", "")
-            rcept_dt = row.get("rcept_dt", "")
-            items.append({
-                "category": "dart",
-                "source": f"DART · {corp}",
-                "title": f"[{corp}] {report_nm}",
-                "link": f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={rcept_no}",
-                "published": f"{rcept_dt[:4]}-{rcept_dt[4:6]}-{rcept_dt[6:]}",
-                "tags": detect_tags(f"{corp} {report_nm}"),
-                "summary": f"접수번호 {rcept_no} 공시 원문",
-            })
+        for page_no in range(1, 6):
+            params = {
+                "crtfc_key": api_key,
+                "bgn_de": bgn_de,
+                "page_no": page_no,
+                "page_count": 100,
+            }
+            resp = requests.get(url, params=params, timeout=20)
+            resp.raise_for_status()
+            data = resp.json()
+            if data.get("status") != "000":
+                break
+            rows = data.get("list", [])
+            for row in rows:
+                corp = row.get("corp_name", "")
+                if not any(target in corp for target in DART_WATCHLIST):
+                    continue
+                rcept_no = row.get("rcept_no", "")
+                report_nm = row.get("report_nm", "")
+                rcept_dt = row.get("rcept_dt", "")
+                items.append({
+                    "category": "dart",
+                    "source": f"DART · {corp}",
+                    "title": f"[{corp}] {report_nm}",
+                    "link": f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={rcept_no}",
+                    "published": f"{rcept_dt[:4]}-{rcept_dt[4:6]}-{rcept_dt[6:]}",
+                    "tags": detect_tags(f"{corp} {report_nm}"),
+                    "summary": f"접수번호 {rcept_no} 공시 원문",
+                })
+            if page_no >= int(data.get("total_page", 1)):
+                break
     except Exception as e:
         print(f"[WARN] DART 수집 실패: {e}")
     return items
