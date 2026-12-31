@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-31 07:34 KST",
-  "count": 98,
+  "updated_at": "2026-12-31 12:40 KST",
+  "count": 97,
   "items": [
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "'26.12월 소비자물가 동향",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080427",
+      "published": "2026-12-31 11:02:42.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "'26.11월 국세수입 동향",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080407",
+      "published": "2026-12-31 11:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "2027년 일상 속 내 생활을 바꿀 혜택, 새해 달라지는 정책 350건을 한눈에",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080425",
+      "published": "2026-12-31 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
+    {
+      "category": "gov",
+      "source": "재정경제부",
+      "title": "물가관계차관회의 개최",
+      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080426",
+      "published": "2026-12-31 00:00:00.0",
+      "tags": [
+        "정책·통계"
+      ],
+      "summary": ""
+    },
     {
       "category": "gov",
       "source": "재정경제부",
@@ -70,47 +114,14 @@
     },
     {
       "category": "gov",
-      "source": "재정경제부",
-      "title": "현장과 정부를 잇는 민생대전환위원회 설치",
-      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080389",
-      "published": "2026-12-29 00:00:00.0",
+      "source": "국가데이터처",
+      "title": "2026년 12월 및 연간 소비자물가동향",
+      "link": "https://mods.go.kr/board.es?mid=a10301040200&act=view&bid=213&list_no=448762",
+      "published": "202612310731",
       "tags": [
         "정책·통계"
       ],
-      "summary": ""
-    },
-    {
-      "category": "gov",
-      "source": "재정경제부",
-      "title": "2027년 국고채 발행계획 및 국채시장 정책방향",
-      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080393",
-      "published": "2026-12-29 00:00:00.0",
-      "tags": [
-        "정책·통계"
-      ],
-      "summary": ""
-    },
-    {
-      "category": "gov",
-      "source": "재정경제부",
-      "title": "靑, 「월급방위대」 1호 과제로 「물가를 반영한 소득세 과표구간 합리적 개편 및 식대 비과세 상향」 발표",
-      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080394",
-      "published": "2026-12-29 00:00:00.0",
-      "tags": [
-        "정책·통계"
-      ],
-      "summary": ""
-    },
-    {
-      "category": "gov",
-      "source": "재정경제부",
-      "title": "\"알차게 배우고 마음껏 누볐습니다\"",
-      "link": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080359",
-      "published": "2026-12-28 00:00:00.0",
-      "tags": [
-        "정책·통계"
-      ],
-      "summary": ""
+      "summary": "[2026년 12월 소비자물가동향]\n  \n□ 12월 소비자물가지수는 전월대비 0.4%, 전년동월대비 2.9% 각각 상승\n  o 전월비는 전기·가스·수도 변동 없고, 농축수산물, 서비스, 공업제품이 상승하여 전체 0.4% 상승\n\n  o 전년동월비는 농축수산물은 하락하였으나, 서비스, 공업제품, 전기·가스·수도가 상승하여 전체 2.9% 상승\n\n□ 식료품및에너지"
     },
     {
       "category": "gov",
@@ -214,17 +225,6 @@
     },
     {
       "category": "gov",
-      "source": "국가데이터처",
-      "title": "한국의 사회동향 2026",
-      "link": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448448",
-      "published": "202612231403",
-      "tags": [
-        "정책·통계"
-      ],
-      "summary": "Ⅰ. 인구, 가구·가족, 주거 영역\n    1. 최근 출생아 수 및 출산율 반등의 인구학적 요인 분석\n    2. 가족 돌봄 현황과 추세, 미래\n    3. 1인 가구 증가에 따른 주거실태 변화와 주거격차\n    4. 대도시권 통근 여건과 주거환경의 관계 분석\n\nⅡ. 소득·소비·자산, 노동, 여가 영역\n    1. 자산불평등 현황과 세대 간 이전 효과\n  "
-    },
-    {
-      "category": "gov",
       "source": "KOSIS 월간동향",
       "title": "인구동향 ( 6 )",
       "link": "http://kosis.kr/rss/trend_rss.jsp?menuId=A",
@@ -259,6 +259,28 @@
     {
       "category": "gov",
       "source": "식품의약품안전처",
+      "title": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50647",
+      "published": "Thu, 31 Dec 2026 01:07:08 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "제목: 축산물 현장 부담은 낮추고, 안전기준은 높인다"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
+      "title": "[보도참고] 바이오의약품 글로벌 생산 허브 도약을 위한 CDMO 규제지원 본격화",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50646",
+      "published": "Wed, 30 Dec 2026 23:01:56 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "[보도참고자료] 바이오의약품 글로벌 생산 허브 도약을 위한 CDMO 규제지원 본격화"
+    },
+    {
+      "category": "gov",
+      "source": "식품의약품안전처",
       "title": "[보도참고] 식약처, 합성 펩타이드·마이크로니들 등 의약품 품질자료 작성 방법 안내",
       "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50645",
       "published": "Tue, 29 Dec 2026 23:16:21 GMT",
@@ -277,17 +299,6 @@
         "F&B·식품"
       ],
       "summary": "[보도자료] 식약처, 복합제네릭 신속 개발 돕는 동등성 가이드라인 발간"
-    },
-    {
-      "category": "gov",
-      "source": "식품의약품안전처",
-      "title": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50643",
-      "published": "Tue, 29 Dec 2026 22:43:10 GMT",
-      "tags": [
-        "F&B·식품"
-      ],
-      "summary": "축산물 현장 부담은 낮추고, 안전기준은 높인다"
     },
     {
       "category": "gov",
@@ -346,25 +357,15 @@
     },
     {
       "category": "gov",
-      "source": "식품의약품안전처",
-      "title": "[보도참고] ‘덜 짠’, ‘덜 단’ 표시, 이렇게 해보세요",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50637",
-      "published": "Mon, 28 Dec 2026 22:53:31 GMT",
+      "source": "농림축산식품부",
+      "title": "농업법인 과세특례, 농업용 면세유 등 국세·지방세 특례 상시화 및 일몰 연장",
+      "link": "https://www.mafra.go.kr/bbs/home/792/582801/artclView.do",
+      "published": "Thu, 31 Dec 2026 09:33:30 +0900",
       "tags": [
+        "백화점·면세",
         "F&B·식품"
       ],
-      "summary": "[보도참고] ‘덜 짠’, ‘덜 단’ 표시, 이렇게 해보세요"
-    },
-    {
-      "category": "gov",
-      "source": "식품의약품안전처",
-      "title": "[보도참고] 카드뮴 초과 검출된 수입 데침 고사리 회수 조치",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50636",
-      "published": "Mon, 28 Dec 2026 08:52:27 GMT",
-      "tags": [
-        "F&B·식품"
-      ],
-      "summary": "[보도참고] 카드뮴 초과 검출된 수입 데침 고사리 회수 조치"
+      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 2026년 농업 분야 국세 세법 개정안이 지난 12월 2일, 지방세 세법 개정안(지방세특례제한법)이 29일 국회 본회의를 통과하여 2027년 1월 1일부터 시행된다고 밝혔다.   이번 국세 관련 세법 개정안에서 눈여겨볼 것은 다음과 같다.  첫째, 올해 12월 31일 특례가 종료될 예정이었던 농업법인 관련 "
     },
     {
       "category": "gov",
@@ -467,15 +468,15 @@
       "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 올해에 이어서 ’27년에도 농업용 면세유에 대한 유가연동보조금을 지원한다고 밝혔다.   농식품부는 올해 중동전쟁으로 인해 높아진 농업인의 유류비 부담 완화를 위하여 농업용 면세유 유가연동보조금 1,282억 원을 지원하고 있다. 그러나 12월 28일 기준으로 면세유 가격이 중동전쟁 이전보다 경유는 20.9%,"
     },
     {
-      "category": "gov",
-      "source": "농림축산식품부",
-      "title": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실!",
-      "link": "https://www.mafra.go.kr/bbs/home/792/582767/artclView.do",
-      "published": "Tue, 29 Dec 2026 09:46:43 +0900",
+      "category": "dart",
+      "source": "DART · 신세계엘앤비",
+      "title": "[신세계엘앤비] 동일인등출자계열회사와의상품ㆍ용역거래",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000209",
+      "published": "2026-12-31",
       "tags": [
-        "F&B·식품"
+        "백화점·면세"
       ],
-      "summary": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 12월 29일 서울 과학기술컨벤션센터에서「2026년 농촌창업 네트워크 성과공유회」를 개최한다고 밝혔다.   농식품부는 지난 3월 18일 농촌 창업가들이 서로 소통하고 정보를 나누며, 자발적인 협력을 통해 새로운 사업 기회를 발굴하는 등 농촌창업 분위기를 더욱 확산하기 위해「농촌창업 네트워크」를 공식 출범하였"
+      "summary": "접수번호 20261231000209 공시 원문"
     },
     {
       "category": "dart",
@@ -489,15 +490,15 @@
       "summary": "접수번호 20261230801454 공시 원문"
     },
     {
-      "category": "dart",
-      "source": "DART · CJ제일제당",
-      "title": "[CJ제일제당] 증권신고서(채무증권)",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000868",
-      "published": "2026-12-30",
+      "category": "news",
+      "source": "구글뉴스 · 유통업계",
+      "title": "늦추위에 새해 결심까지…유통업계, 1월 소비 수요 잡는다 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aFRCR3lsQ1RDa2cxWjBqbUJKYkR4NDY0bV9WWGZVSnJxLXh3SFNtaGpIRkdMbzdVX3YwR3JGSEpER3RmdWxGdTBRNm9aWlkyY01mN3pHWVp0YlFIYUNTVVZTTzM?oc=5",
+      "published": "Thu, 31 Dec 2026 00:33:12 GMT",
       "tags": [
         "유통일반"
       ],
-      "summary": "접수번호 20261230000868 공시 원문"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aFRCR3lsQ1RDa2cxWjBqbUJKYkR4NDY0bV9WWGZVSnJxLXh3SFNtaGpIRkdMbzdVX3YwR3JGSEpER3RmdWxGdTBRNm9aWlkyY01mN3pHWVp0YlFIYUNTVVZTTzM?oc=5\" target=\""
     },
     {
       "category": "news",
@@ -509,6 +510,50 @@
         "유통일반"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeHdxRGYwTWxMeDFDM0JkWkVUaFpvZzFrX2k5dUhsb2NSZDFDT2Z3ZHZYOFhTWFRDcG96dDFxTVNkM2VfYnFEMDFzdDhQb3l5LW8yR1lPXzhGNG9kVE5EdUZGQWlmV21vckJ2Zg?oc="
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 유통업계",
+      "title": "유통업계, 새해맞이 쇼핑 행사 풍성…건강·겨울용품부터 순금까지 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CQzZhRWFhdjZ4NDhiX1pmZzJHeG1SRVJPU3dUVkhJWER1NFNJZ2hNWUlQdGZlSkRBRU43NXFtTU9kVGFBbEt2MFItVk03MXBqbnpfaU8ycTRsUVlSempsWGw4Q3NmVTFrMjc2YkZWemM?oc=5",
+      "published": "Thu, 31 Dec 2026 01:16:51 GMT",
+      "tags": [
+        "유통일반"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9CQzZhRWFhdjZ4NDhiX1pmZzJHeG1SRVJPU3dUVkhJWER1NFNJZ2hNWUlQdGZlSkRBRU43NXFtTU9kVGFBbEt2MFItVk03MXBqbnpfaU8ycTRsUVlSempsWGw4Q3NmVTFrMjc2YkZWem"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 유통업계",
+      "title": "\"양의 해가 온다\"...유통업계, 새해 소비심리 겨냥 '띠 마케팅' 총력 - 오피니언뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uUzFCcXpMTDFvdk11UFpWZC1CYS1QRmdqVnBaMndYVmVtU09CMGxrenpYN2xYSDNYWXd6TVRTTmpWck1uR2IwMU1ldnQ2QVhxOGc2VXdQd25NOTl2VE51RzlKSGlHcGdJcHlUcDBhbXc?oc=5",
+      "published": "Thu, 31 Dec 2026 00:55:00 GMT",
+      "tags": [
+        "유통일반"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1uUzFCcXpMTDFvdk11UFpWZC1CYS1QRmdqVnBaMndYVmVtU09CMGxrenpYN2xYSDNYWXd6TVRTTmpWck1uR2IwMU1ldnQ2QVhxOGc2VXdQd25NOTl2VE51RzlKSGlHcGdJcHlUcDBhbX"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 유통업계",
+      "title": "유통업계, 연말 맞아 '나눔 손길' 확대..먹거리 넘어 생활·돌봄까지 - 한국정경신문",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3YzJtbG5xVlR0bW9ScGdHQnpZZjJiNmxNVmZoUkZmYWRkNzliV3pZeXludUQwaTUwQXBGc21DbUUzQnJobTR1RmlyMlVfZGhOUEE?oc=5",
+      "published": "Thu, 31 Dec 2026 03:18:09 GMT",
+      "tags": [
+        "유통일반"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3YzJtbG5xVlR0bW9ScGdHQnpZZjJiNmxNVmZoUkZmYWRkNzliV3pZeXludUQwaTUwQXBGc21DbUUzQnJobTR1RmlyMlVfZGhOUEE?oc=5\" target=\"_blank\">유통업계, 연말 맞아 '나눔 "
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 유통업계",
+      "title": "상품 추천 넘어 쇼핑까지...유통업계, 새해 AI 역량 키운다 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pQlJlOWU2ejMxX1R4c2VRNEVUTUd4VnNXVFJDY3dXMDNKNGNpTTZtQWFQRkJpOTlkY2tyUzRfNnl2MjJldHNieU50cU90TmJEdkNTaFJkUm1EWU9HdDBvRFpSbjFBcW16V1HSAW9BVV95cUxNTXNvcFRsYTRZcGgxeE1HQWV3NlhzU3o3WWVWX0N0RXVrdGNPMHhGM0Jta3Ftb1M5VEpqTkV5X0pwQWJoOW1xT3ZUa3NxNmd3RkJla1Z5LXVaLWVjS29xMFU1bktsaDNjNWRsdnJIUGc?oc=5",
+      "published": "Wed, 30 Dec 2026 22:00:00 GMT",
+      "tags": [
+        "유통일반"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9pQlJlOWU2ejMxX1R4c2VRNEVUTUd4VnNXVFJDY3dXMDNKNGNpTTZtQWFQRkJpOTlkY2tyUzRfNnl2MjJldHNieU50cU90TmJEdkNTaFJkUm1EWU9HdDBvRFpSbjFBcW16V1HSAW9BVV"
     },
     {
       "category": "news",
@@ -525,69 +570,24 @@
     {
       "category": "news",
       "source": "구글뉴스 · 유통업계",
-      "title": "상품 추천 넘어 쇼핑까지...유통업계, 새해 AI 역량 키운다 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pQlJlOWU2ejMxX1R4c2VRNEVUTUd4VnNXVFJDY3dXMDNKNGNpTTZtQWFQRkJpOTlkY2tyUzRfNnl2MjJldHNieU50cU90TmJEdkNTaFJkUm1EWU9HdDBvRFpSbjFBcW16V1HSAW9BVV95cUxNTXNvcFRsYTRZcGgxeE1HQWV3NlhzU3o3WWVWX0N0RXVrdGNPMHhGM0Jta3Ftb1M5VEpqTkV5X0pwQWJoOW1xT3ZUa3NxNmd3RkJla1Z5LXVaLWVjS29xMFU1bktsaDNjNWRsdnJIUGc?oc=5",
-      "published": "Wed, 30 Dec 2026 22:00:00 GMT",
+      "title": "[아듀2026!/유통⑥끝]백화점은 명품, 다이소는 초저가…소비 양극화에 사라지는 '중간 시장' - 비즈니스플러스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZV2E5VWZiM1ZldnE3Zk1lN1RSMm1yaERzZ3NQbVNUZUluN2pNMTN3S2QzcFhmV1J6UnJyUnZnTURMemFheDh6dVM0R1NnNGgxYUZMZFYtWDVqcUtZVW5hc3pTT1F3UG02ZWw1Q09R?oc=5",
+      "published": "Wed, 30 Dec 2026 23:37:07 GMT",
       "tags": [
-        "유통일반"
+        "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9pQlJlOWU2ejMxX1R4c2VRNEVUTUd4VnNXVFJDY3dXMDNKNGNpTTZtQWFQRkJpOTlkY2tyUzRfNnl2MjJldHNieU50cU90TmJEdkNTaFJkUm1EWU9HdDBvRFpSbjFBcW16V1HSAW9BVV"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZV2E5VWZiM1ZldnE3Zk1lN1RSMm1yaERzZ3NQbVNUZUluN2pNMTN3S2QzcFhmV1J6UnJyUnZnTURMemFheDh6dVM0R1NnNGgxYUZMZFYtWDVqcUtZVW5hc3pTT1F3UG02ZWw1Q09R?o"
     },
     {
       "category": "news",
-      "source": "구글뉴스 · 유통업계",
-      "title": "[2027년 유통업계 트렌드] \"AI 쇼핑에이전트 고도화·외국인 해외시장 '성장동력'\" - 베타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TVjlYazE3X2VLUHpyX3dKQXZ6UWFVcHVzZVlRYzlzcjRYeDJzVENDcUhSejJQV19QcGN0dnJ4ZGY4bFFSWGFkeWY0N1ltUXpsR0lLblZmcU9WalU1S283LVI0cjE?oc=5",
-      "published": "Wed, 30 Dec 2026 11:49:40 GMT",
+      "source": "구글뉴스 · 백화점 매출",
+      "title": "변수는 달러-원 환율…백화점 명품 소비 꺾였다 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5VlRRTkktRXNfdWg0UGg4VFJFaWFjSEREQUVXdTdGcGplYmFmcnlwRVlmTnlzSkVFVFZiYXRnY09VbDRtNEd6SDF3WXNyNlBjaUNhQ0N3dFMyLXdBamRxZGhVVE9qb01tUGdURFR1SHo?oc=5",
+      "published": "Thu, 31 Dec 2026 00:05:45 GMT",
       "tags": [
-        "유통일반"
+        "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TVjlYazE3X2VLUHpyX3dKQXZ6UWFVcHVzZVlRYzlzcjRYeDJzVENDcUhSejJQV19QcGN0dnJ4ZGY4bFFSWGFkeWY0N1ltUXpsR0lLblZmcU9WalU1S283LVI0cjE?oc=5\" target=\""
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 유통업계",
-      "title": "유통업계, 새해 할인전…백화점 최대 70%·대형마트 한우 반값 - 경기일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93X29NVnNyczdkeDN6NXdHMXlBYVdaS0xyQlJtbkZnWi1zenJsMW1SQzQwd3Z2Z2pXa2V5N096TXA3eFFfTDdORzlIZlJFWjZVVmdQTkdMdS12Tzg?oc=5",
-      "published": "Wed, 30 Dec 2026 06:57:45 GMT",
-      "tags": [
-        "백화점·면세",
-        "마트·편의점"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE93X29NVnNyczdkeDN6NXdHMXlBYVdaS0xyQlJtbkZnWi1zenJsMW1SQzQwd3Z2Z2pXa2V5N096TXA3eFFfTDdORzlIZlJFWjZVVmdQTkdMdS12Tzg?oc=5\" target=\"_blank\">유통업계"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 유통업계",
-      "title": "열흘 빨라진 내년 설 명절⋯ 대목 준비 들어간 유통업계 - 국민일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yUHYxRXpIcy1UUzZvRnItcHdpbkZ1T0d0dUFzQ1ZRSkZPb2JIbnhyTUZxWEdPRGhvdjQ4d3FpOGN1VlFrbDR5eG53Tm81WGtwM0pHMV91SXQ?oc=5",
-      "published": "Wed, 30 Dec 2026 17:36:00 GMT",
-      "tags": [
-        "유통일반"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yUHYxRXpIcy1UUzZvRnItcHdpbkZ1T0d0dUFzQ1ZRSkZPb2JIbnhyTUZxWEdPRGhvdjQ4d3FpOGN1VlFrbDR5eG53Tm81WGtwM0pHMV91SXQ?oc=5\" target=\"_blank\">열흘 빨라진 내"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 유통업계",
-      "title": "[유통결산①] 유통업계, 생존 공식 다시 쓴다…내년이 기대되는 이유 - 투데이신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUVJQUVFqTU5TSGVwcGVxblYxdENHRDdtckUyS0dwX1pabDJCRy1HSlJheUNVaktWWHB0My1WSHoyLXFzaU5TaUx4Wk5aWWQzSTFta09nVHFMNEtqMnlQd044Z1prWFBDeTNv0gFvQVVfeXFMTXExRTBXcEhnSllMMUFiZ2d1OUFTekdRSkUtVXZDWlBHVTNzQzFhVnF4QnUzdVVZWlRXUEFvWXIxWkZfcjZ5Vjc4VWtyUGRvVjFKRl9DdE9FQWZPRUd4Q29NeHdVY3dtQVBvNmsxNWdV?oc=5",
-      "published": "Wed, 30 Dec 2026 00:24:34 GMT",
-      "tags": [
-        "유통일반"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUVJQUVFqTU5TSGVwcGVxblYxdENHRDdtckUyS0dwX1pabDJCRy1HSlJheUNVaktWWHB0My1WSHoyLXFzaU5TaUx4Wk5aWWQzSTFta09nVHFMNEtqMnlQd044Z1prWFBDeTNv0gFvQV"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 유통업계",
-      "title": "유통업계, 연말 온정 나누기···기부부터 맞춤형 돌봄까지 - 스마트비즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oa1lVT196RERRQVNOZXVLOUQySl9jS3daUlBOblMwMnNpaGNCRVBxWmtGVXhFaG1JNGlRSXp5X0VqWG5ZdlFTRXp4Uy04UkRscElad18zeDVDMGthaGZjeExONmdlSndlOHpiNA?oc=5",
-      "published": "Wed, 30 Dec 2026 08:12:11 GMT",
-      "tags": [
-        "마트·편의점"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5oa1lVT196RERRQVNOZXVLOUQySl9jS3daUlBOblMwMnNpaGNCRVBxWmtGVXhFaG1JNGlRSXp5X0VqWG5ZdlFTRXp4Uy04UkRscElad18zeDVDMGthaGZjeExONmdlSndlOHpiNA?oc="
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA5VlRRTkktRXNfdWg0UGg4VFJFaWFjSEREQUVXdTdGcGplYmFmcnlwRVlmTnlzSkVFVFZiYXRnY09VbDRtNEd6SDF3WXNyNlBjaUNhQ0N3dFMyLXdBamRxZGhVVE9qb01tUGdURFR1SH"
     },
     {
       "category": "news",
@@ -603,6 +603,28 @@
     {
       "category": "news",
       "source": "구글뉴스 · 백화점 매출",
+      "title": "주식계좌 불어날 땐 명품도 척척 샀는데…분위기 심상찮다 [분석+] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yeS1MTTNjRHJPbVI1NVpabTBaWTJiek4tLVF2c2lUbnFvT2dEU3VJRjI4MVBfeHF6dHNiOGhGVnVObTFZZGJIb2VfQVVuTG9SMl9ZcTVCUzlTZw?oc=5",
+      "published": "Thu, 31 Dec 2026 01:10:46 GMT",
+      "tags": [
+        "백화점·면세"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yeS1MTTNjRHJPbVI1NVpabTBaWTJiek4tLVF2c2lUbnFvT2dEU3VJRjI4MVBfeHF6dHNiOGhGVnVObTFZZGJIb2VfQVVuTG9SMl9ZcTVCUzlTZw?oc=5\" target=\"_blank\">주식계좌 "
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 백화점 매출",
+      "title": "백화점 28개월만에 역성장… “명품 꿈도 못 꿔요” - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40S2h2WWVQOURFdGFDUDB0cHI0cF9OY1BCOTVXdy04QU9iV19KckVmVUxhSVoyWng5THBxdkdDbWxpUHk0ZVhkMmZNMEVjLUhk?oc=5",
+      "published": "Thu, 31 Dec 2026 02:09:07 GMT",
+      "tags": [
+        "백화점·면세"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE40S2h2WWVQOURFdGFDUDB0cHI0cF9OY1BCOTVXdy04QU9iV19KckVmVUxhSVoyWng5THBxdkdDbWxpUHk0ZVhkMmZNMEVjLUhk?oc=5\" target=\"_blank\">백화점 28개월만에 역성장… “명품"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 백화점 매출",
       "title": "백화점 매출 17개월 만에 역신장…11월 4.5% 감소 - 대한경제",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82NENMejItTkdQZC1ELW0yQVZKQ1pIdVFpRWhnUU10bFA3UkFka2xxdkZDYTdCRXdFVnNwbk1KRlgzenQtNmZtSHVSLUN6MThVMlVsMEIwRTBYNmUtb0puTkRDcDY3SGdQdXIxNThmVnMyb1U?oc=5",
       "published": "Wed, 30 Dec 2026 07:09:58 GMT",
@@ -614,47 +636,25 @@
     {
       "category": "news",
       "source": "구글뉴스 · 백화점 매출",
-      "title": "백화점 3사 매출 17개월 만에 감소…건당 구매액 9.4% 줄어 - 포커스타임즈",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxU0V3dGZDRW02SnlaTEVjbEZsRExSdzVjbEVZQ1VkQ1V0a1VPQnFXdWhWQU1SZ0VwYXo2cDZ1LXFMN2VGdFBJcmJ4Skx0aWwyRlJiOHRFdnU?oc=5",
-      "published": "Wed, 30 Dec 2026 04:20:12 GMT",
+      "title": "‘쇼핑 수요 일본에 갔나’…백화점 질주 급브레이크 - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04SGNFa1g2LUhkS1lyZkpiYXBGeWQzYkl3Z0xWVU5oMjRBa2ViQ0pfeFdnd0RPM1dyajNTTFowTV9wZ1VqcTVmWG1mcWJMUndTWEHSAVNBVV95cUxPOEMyZ1p5YXBWZU9ZTUlWN1A0VFc0OXUyQVU1anRIUDJudWc3Wk40ZzlhQk1td2Z1eU0tOTYzRnNWc0FFcnR2WWs5MDFQYUgxRFBkZw?oc=5",
+      "published": "Wed, 30 Dec 2026 21:20:05 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxU0V3dGZDRW02SnlaTEVjbEZsRExSdzVjbEVZQ1VkQ1V0a1VPQnFXdWhWQU1SZ0VwYXo2cDZ1LXFMN2VGdFBJcmJ4Skx0aWwyRlJiOHRFdnU?oc=5\" target=\"_blank\">백화점 3사 매"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE04SGNFa1g2LUhkS1lyZkpiYXBGeWQzYkl3Z0xWVU5oMjRBa2ViQ0pfeFdnd0RPM1dyajNTTFowTV9wZ1VqcTVmWG1mcWJMUndTWEHSAVNBVV95cUxPOEMyZ1p5YXBWZU9ZTUlWN1A0VF"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 백화점 매출",
-      "title": "명품도 안 팔려…11월 백화점 매출 17개월 만에 감소 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGQzZ3NQZEhYT0xXMjZLdWhHR3QwWVBCS25rMVlNU0pQR1pqMXFFUHNrTkxBSkxUREZtLVNvSXVHYVFQZFdfcF91MzVkY01Ea0tqcEhrSmhXb3pGYjBiVFU5VUdJY1BtVllMVllfdTVTMXFQSWhZdjRNNkhGZEZJYXcwdG4tUdIBmgFBVV95cUxNTEVXY3drTHBXcG5MZl9KZzFwZ1Rjd1I3MnIwUnlkTERKb3lQdG1DTnR2RUpHLVUtd1oySHNhN3BTdDROVTRjMHd1eVU1OHRaOWptWms2Sm5mWkNzM0VCN0gyd21aeWVQdC1MT1ZGbFl1XzRPMmcxYUw2bDRSLTVRMUdyRHpsTFJNUkpIMjRMN2hzVVhMSHczWmt3?oc=5",
-      "published": "Wed, 30 Dec 2026 02:41:00 GMT",
-      "tags": [
-        "백화점·면세"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGQzZ3NQZEhYT0xXMjZLdWhHR3QwWVBCS25rMVlNU0pQR1pqMXFFUHNrTkxBSkxUREZtLVNvSXVHYVFQZFdfcF91MzVkY01Ea0tqcEhrSmhXb3pGYjBiVFU5VUdJY1BtVllMVllfdT"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 백화점 매출",
-      "title": "명품 불패도 옛말…백화점 매출 1년 5개월 만에 꺾였다 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NVGRvMnZqUG1EenhacHlxNVRYb0lVYmFOeHBWTE1CQURMRWpEYXZSeEZoZURTY3VvTGJaQkR3ajgzRG1CWFA3eGg3TXF3M0huUGQ1eThZY3hmbWNPR3dDZVlGRlAzczJmLWJxb3ctalE?oc=5",
-      "published": "Wed, 30 Dec 2026 02:00:00 GMT",
-      "tags": [
-        "백화점·면세"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5NVGRvMnZqUG1EenhacHlxNVRYb0lVYmFOeHBWTE1CQURMRWpEYXZSeEZoZURTY3VvTGJaQkR3ajgzRG1CWFA3eGg3TXF3M0huUGQ1eThZY3hmbWNPR3dDZVlGRlAzczJmLWJxb3ctal"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 백화점 매출",
-      "title": "백화점 매출 17개월 만에 감소…대형마트도 15.9% 급감 - 메트로신문",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vcDVISVhwQnJZd3poUXE2bFV1R2wyNFNDR185QXVBMDBTeWs5d3NScWdFcmo0SzY2WjBSV2JNbncxbFdmV3hBQi14cjZBdkJxQVRaVGVLSlBUTWtDNUhENg?oc=5",
-      "published": "Wed, 30 Dec 2026 07:04:30 GMT",
+      "title": "대형마트 매출 15.9% 급락·명품도 12.7% 뚝…온라인 유통 비중 62%까지 치솟아 - 뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPc1Y3M1dON1AxOEhHd3JxSW1iQVJJSXI1VG95Z3J6aDNWejB3VGlnTnZOOVFkMHhISS1vb3FHQ0NYUHNqazlJUGpBSVQzYWhEdmRoSnFNaWdqejdydUtRUGdYMXpXR1BFMGhtSA?oc=5",
+      "published": "Wed, 30 Dec 2026 23:45:14 GMT",
       "tags": [
         "백화점·면세",
         "마트·편의점"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vcDVISVhwQnJZd3poUXE2bFV1R2wyNFNDR185QXVBMDBTeWs5d3NScWdFcmo0SzY2WjBSV2JNbncxbFdmV3hBQi14cjZBdkJxQVRaVGVLSlBUTWtDNUhENg?oc=5\" target=\"_blan"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBPc1Y3M1dON1AxOEhHd3JxSW1iQVJJSXI1VG95Z3J6aDNWejB3VGlnTnZOOVFkMHhISS1vb3FHQ0NYUHNqazlJUGpBSVQzYWhEdmRoSnFNaWdqejdydUtRUGdYMXpXR1BFMGhtSA?oc="
     },
     {
       "category": "news",
@@ -669,126 +669,137 @@
     },
     {
       "category": "news",
-      "source": "구글뉴스 · 백화점 매출",
-      "title": "백화점, 17개월 만에 매출 감소…편의점은 17개월 연속 증가 - 뉴스후플러스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4VGEyTThPMTZoODNHYkVTeWdzbnFCM0pZX0lFUHpVa29nVFJNR0txN1Q2ZkdFMEdxYWZtdkdwRnVubkNWVkZKMU5pOHZCb1o5NnFNdENxRkQ3QnBUdTROZUhSVFZoTWFrNjNnNm5n?oc=5",
-      "published": "Wed, 30 Dec 2026 09:01:00 GMT",
-      "tags": [
-        "백화점·면세",
-        "마트·편의점"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFB4VGEyTThPMTZoODNHYkVTeWdzbnFCM0pZX0lFUHpVa29nVFJNR0txN1Q2ZkdFMEdxYWZtdkdwRnVubkNWVkZKMU5pOHZCb1o5NnFNdENxRkQ3QnBUdTROZUhSVFZoTWFrNjNnNm5n?o"
-    },
-    {
-      "category": "news",
       "source": "구글뉴스 · 이커머스",
-      "title": "[2026 유통결산④] 쿠팡 독주에 생긴 균열···다시 불붙은 이커머스 주도권 경쟁 - 시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xaXRIeEJ6dmJzLWd4Yi1ETWduZ0w2QUN4NHJmcmJlZFdfV0ZrNlRoRTJkdEdLd3AxQXJ2cTBpc2ptWlJCemxwNjM5RFJCZElqSTBoVW12TEZzNEJwbUJPZGxGOFIyN0JGZjVJbm13WE9pQdIBdkFVX3lxTE56YlBwWVl1ZTBzNUJPSk9qeGZIdVlNM1JpV2hUa2hMYUh0NzF0bXJxRzBaTlRsWV9faG13VVNsRzJHd21NUlZfdDQ5VW50RWVOY2c2QmM1bGxLM2FOZUVHU2NSa044c2h0SHpSUkRpNlRlVG5ZMmc?oc=5",
-      "published": "Wed, 30 Dec 2026 06:22:48 GMT",
+      "title": "겨울옷 장만 아직이라면…새해 이커머스 할인전 노려보세요 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1MzR1I0TG9rTlJtWWlkZUVSM1hkNWNQUklHTWtsN3d5VE1nQjNScEdpQ3hPWHNUMDBHRjQtcFh6S1dOR3d5V1JWdFVKaERrZGdvWDJjdDFzTHU4dk1pSEFxRm9UMW9MczgtejhQTFhPaUhDV3kwY0xwdlN3VVE4Vw?oc=5",
+      "published": "Thu, 31 Dec 2026 00:40:19 GMT",
       "tags": [
         "이커머스"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE8xaXRIeEJ6dmJzLWd4Yi1ETWduZ0w2QUN4NHJmcmJlZFdfV0ZrNlRoRTJkdEdLd3AxQXJ2cTBpc2ptWlJCemxwNjM5RFJCZElqSTBoVW12TEZzNEJwbUJPZGxGOFIyN0JGZjVJbm13WE"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1MzR1I0TG9rTlJtWWlkZUVSM1hkNWNQUklHTWtsN3d5VE1nQjNScEdpQ3hPWHNUMDBHRjQtcFh6S1dOR3d5V1JWdFVKaERrZGdvWDJjdDFzTHU4dk1pSEFxRm9UMW9MczgtejhQTF"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 이커머스",
-      "title": "쿠팡 반등 채비, 네이버는 확장 속도...“2027년 이커머스 승부처는 배송·AI·신뢰” - 코리아리포트",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnQWRsNmhIeEVkR3lLT1BvUy14YXlObVhXU0ljYlBXTDlvZjRETlhmdG1saWIwQXY1MGVDTmRrTmVzU1l3MmlCYWhCNjRuY3Z1R2FVMk5RUkVpaHI5UEJEWGpKemtLMzN4MjVrYkF4TUU?oc=5",
-      "published": "Tue, 29 Dec 2026 23:42:40 GMT",
+      "title": "[2026 경제 결산 ④] 쿠팡은 무너지지 않는가…한국 이커머스 패권전쟁 - https://www.climatepol.com/",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQUlEZ28zLU5YNzlNSW9iZVRDVWMteXFybWFzRmZSbC1meTJib3hTWDI1MEFNdjYzbVB4UVgyT182MlpMZW9oUWVRTEJrRmplTDZqeUdoel82N25PRmhLdFZMaXgxSFkyTHdYMA?oc=5",
+      "published": "Wed, 30 Dec 2026 23:35:23 GMT",
       "tags": [
         "이커머스"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBnQWRsNmhIeEVkR3lLT1BvUy14YXlObVhXU0ljYlBXTDlvZjRETlhmdG1saWIwQXY1MGVDTmRrTmVzU1l3MmlCYWhCNjRuY3Z1R2FVMk5RUkVpaHI5UEJEWGpKemtLMzN4MjVrYkF4TU"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQUlEZ28zLU5YNzlNSW9iZVRDVWMteXFybWFzRmZSbC1meTJib3hTWDI1MEFNdjYzbVB4UVgyT182MlpMZW9oUWVRTEJrRmplTDZqeUdoel82N25PRmhLdFZMaXgxSFkyTHdYMA?oc="
     },
     {
       "category": "news",
       "source": "구글뉴스 · 이커머스",
-      "title": "[2026 유통 결산③] 저가 공세부터 글로벌 진출까지…이커머스·패션 유통 대격변 - 메가경제",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85TUxsRkRfanZHbzN2bjlOckhzYlozUEpjYTQyWkdoYi1Ra3JzUm1FZmNSckdkYVNrQnJRVGsxeG5jOEhRQVcxY0V6bE13MDdjcXdLS01xY2dSbFZVTU1IQjRtc0J5dmk0RjZ1VTdMU09sZ9IBckFVX3lxTE85TUxsRkRfanZHbzN2bjlOckhzYlozUEpjYTQyWkdoYi1Ra3JzUm1FZmNSckdkYVNrQnJRVGsxeG5jOEhRQVcxY0V6bE13MDdjcXdLS01xY2dSbFZVTU1IQjRtc0J5dmk0RjZ1VTdMU09sZw?oc=5",
-      "published": "Wed, 30 Dec 2026 04:55:36 GMT",
+      "title": "쇼피코리아, 베트남 호찌민서 ‘K-소상공인’ 쇼케이스 통해 현지 진출 지원… 참여 기업 일평균 주문 31배 증가 - 충북데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EZmh5aFpPTzBLQlc2a01FZlBqbkJvTGxqekpIRjVLcE5aOFpPUThSR0tnOFg1dlBzYlppWlRkWVFwOGd4NnR3TEVGMXVzTTkzamlkSXRIbjQ3WnFIc016cnQ4UTI?oc=5",
+      "published": "Thu, 31 Dec 2026 02:52:41 GMT",
+      "tags": [
+        "이커머스"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EZmh5aFpPTzBLQlc2a01FZlBqbkJvTGxqekpIRjVLcE5aOFpPUThSR0tnOFg1dlBzYlppWlRkWVFwOGd4NnR3TEVGMXVzTTkzamlkSXRIbjQ3WnFIc016cnQ4UTI?oc=5\" target=\""
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 이커머스",
+      "title": "무신사, 中 티몰 ‘라이징스타’ 선정 - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XaFkxMXdIV0lGa3M1djAtZ0pLSFhRejMzS1VHckxtXzVSV0VqYlJuSzdHTTdnV1B5YUhRZXR3REFMdFk2MlpSTk5BbTVEaUpfTDUtdVY5UQ?oc=5",
+      "published": "Thu, 31 Dec 2026 02:25:36 GMT",
+      "tags": [
+        "이커머스"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XaFkxMXdIV0lGa3M1djAtZ0pLSFhRejMzS1VHckxtXzVSV0VqYlJuSzdHTTdnV1B5YUhRZXR3REFMdFk2MlpSTk5BbTVEaUpfTDUtdVY5UQ?oc=5\" target=\"_blank\">무신사, 中 티몰"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 이커머스",
+      "title": "무신사, 中 티몰서 ‘글로벌 패션 라이징 스타상’ 수상 - 어패럴뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X0NwdVJGTlhndExwRU5BVHFCSEtubEJzdVNZY1ZwUWN0bFpSSUFoMzZseGk5NzRNY3c1Um9IYkN4ZDdlVzBpRmdBLXhpRV9DZzZmQWVkYXNQOFhJT2lLYTdhN05zUFBiZ3h4WEpHUEsyanczVUE?oc=5",
+      "published": "Thu, 31 Dec 2026 00:59:56 GMT",
       "tags": [
         "이커머스",
         "패션·뷰티"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE85TUxsRkRfanZHbzN2bjlOckhzYlozUEpjYTQyWkdoYi1Ra3JzUm1FZmNSckdkYVNrQnJRVGsxeG5jOEhRQVcxY0V6bE13MDdjcXdLS01xY2dSbFZVTU1IQjRtc0J5dmk0RjZ1VTdMU0"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X0NwdVJGTlhndExwRU5BVHFCSEtubEJzdVNZY1ZwUWN0bFpSSUFoMzZseGk5NzRNY3c1Um9IYkN4ZDdlVzBpRmdBLXhpRV9DZzZmQWVkYXNQOFhJT2lLYTdhN05zUFBiZ3h4WEpHUE"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 이커머스",
-      "title": "틱톡샵, 내년 3월 국내 상륙…이커머스 시장 경쟁 본격화 - 한국공공정책신문",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5YYXZrSzlEMUdTTkJKNUplZFFWOHc5UkRlcEJWcTlFTWhjdzMwM29SUDdzbjV0c24xdnozTk9FLW9vSmJR?oc=5",
-      "published": "Wed, 30 Dec 2026 08:40:09 GMT",
+      "title": "무신사, 中 진출 탄력…티몰 글로벌 패션 라이징 스타상 수상 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fUGtTLVo2SWlKXzBIVWdZRVAySVU2TDFrYVpiallvS2QxaVM3Z2gwNW92N1ppcVYzM0U4OEh2UHZUel9QNFpWZUlsdGg4TGRyMjJ1dzlWREpCLUJkcWxXV2gtbHZqZVliaUQwU1F4MlA?oc=5",
+      "published": "Thu, 31 Dec 2026 00:02:00 GMT",
       "tags": [
-        "이커머스"
+        "이커머스",
+        "패션·뷰티"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE5YYXZrSzlEMUdTTkJKNUplZFFWOHc5UkRlcEJWcTlFTWhjdzMwM29SUDdzbjV0c24xdnozTk9FLW9vSmJR?oc=5\" target=\"_blank\">틱톡샵, 내년 3월 국내 상륙…이커머스 시장 경쟁 본격화</a>"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 이커머스",
-      "title": "무신사, 中 티몰서 거래액 173% 신장…‘라이징스타’ 선정 - 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00SnRTdGNzaDFDX18tR1ptNkNWQjJURE9fTGJ0aklCZmxvZGVwYzJzS1dNSXVJdTlNbmVRR1hfcnB5SndLZktISWZkY29uVnNiZGxESy1B?oc=5",
-      "published": "Wed, 30 Dec 2026 22:23:58 GMT",
-      "tags": [
-        "이커머스"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE00SnRTdGNzaDFDX18tR1ptNkNWQjJURE9fTGJ0aklCZmxvZGVwYzJzS1dNSXVJdTlNbmVRR1hfcnB5SndLZktISWZkY29uVnNiZGxESy1B?oc=5\" target=\"_blank\">무신사, 中 티몰서 "
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 이커머스",
-      "title": "네이버, 물류기업 딜리버스 인수… AI 기반 배송 경쟁력 강화 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa09rMkNnYTlFMDBvaGRIc0l3ci1SV0oxVFRUUVdyeHNyOWJCYnVYbm81ZjhTV2NlTDI1a2NNS2w0REtUTUYzaFdQMTFZd1VwQXlYN0U4NXVLTjRYVEhDN1dnS3VnZjNFaW16WGR4aXhDamFrc0pXYUlTb0hNVk5GYU930gGWAUFVX3lxTE5pSlBiQXppYklBeU5rNm1kZ3BCUlE5S2tHSWdPLUFONUE5SzhVX2pPQkxva1VoekUxUk5jV2tMQmRxU3JCYnotOXhvZmtJM0FILTVsRWpwaUtycXBhY21Bb3NWem1sSXpZTTE2X3RmUDhVWFIxZEYwaE53Q3pTNkpVQjA5TG12MEQtOWY2ZC1SNUQ1eVF2UQ?oc=5",
-      "published": "Wed, 30 Dec 2026 05:17:00 GMT",
-      "tags": [
-        "이커머스"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOa09rMkNnYTlFMDBvaGRIc0l3ci1SV0oxVFRUUVdyeHNyOWJCYnVYbm81ZjhTV2NlTDI1a2NNS2w0REtUTUYzaFdQMTFZd1VwQXlYN0U4NXVLTjRYVEhDN1dnS3VnZjNFaW16WGR4aX"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 이커머스",
-      "title": "카페24, 올해 오프라인 컨퍼런스에 5,200명 몰려… 12개 행사 모두 흥행 - 이코노미스트",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UQllCN0E3UkRyMGMxYnhfR21kUVM1UTk2Z01yS1VlRGJka3JiZTFHQTZ4TDBxNEVGaUlLcHhsb2FVS3ZVUngwcDFNX2JIVXlCVkpSTkE3NUt5eUl1OUVSN3ln?oc=5",
-      "published": "Wed, 30 Dec 2026 07:11:00 GMT",
-      "tags": [
-        "이커머스"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UQllCN0E3UkRyMGMxYnhfR21kUVM1UTk2Z01yS1VlRGJka3JiZTFHQTZ4TDBxNEVGaUlLcHhsb2FVS3ZVUngwcDFNX2JIVXlCVkpSTkE3NUt5eUl1OUVSN3ln?oc=5\" target=\"_bl"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5fUGtTLVo2SWlKXzBIVWdZRVAySVU2TDFrYVpiallvS2QxaVM3Z2gwNW92N1ppcVYzM0U4OEh2UHZUel9QNFpWZUlsdGg4TGRyMjJ1dzlWREpCLUJkcWxXV2gtbHZqZVliaUQwU1F4Ml"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 편의점 신제품",
-      "title": "오비맥주, 저칼로리 '카스 슈퍼 라이트' 출시…열량 40% 낮춰 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vMkJzOGIzR1hOVDFNdDhxZ0lvR3l5cHY1YmxPWllBWjYtR2tTQzZSQzJOU0NlaGFhbTBqWThZYWliSEtxbDNrazFjX2JQeVE0aVE?oc=5",
-      "published": "Wed, 30 Dec 2026 01:11:04 GMT",
+      "title": "CU, 한파에 원컵 매출 17.8% 증가…해장국·핫초코 신제품 3종 출시 - 스마트경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42NEpMNElBendCN3N1UlpFTUJuamdfeVRnWlBzMnF0TWVEb1AwS05OZUVWa19aNkpFdk9OWUVoZ09JNnhHaGZ3ZVZ6QkFnM2UzY2tIRkpQbEZQTzNXMXctck05Y0NuMV9haTZmaEVpY2Y?oc=5",
+      "published": "Thu, 31 Dec 2026 02:20:00 GMT",
       "tags": [
         "마트·편의점"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vMkJzOGIzR1hOVDFNdDhxZ0lvR3l5cHY1YmxPWllBWjYtR2tTQzZSQzJOU0NlaGFhbTBqWThZYWliSEtxbDNrazFjX2JQeVE0aVE?oc=5\" target=\"_blank\">오비맥주, 저칼로리 '카스 슈"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE42NEpMNElBendCN3N1UlpFTUJuamdfeVRnWlBzMnF0TWVEb1AwS05OZUVWa19aNkpFdk9OWUVoZ09JNnhHaGZ3ZVZ6QkFnM2UzY2tIRkpQbEZQTzNXMXctck05Y0NuMV9haTZmaEVpY2"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 편의점 신제품",
-      "title": "CJ웰케어, ‘당류 0.2g’ 웨하스 출시...30일부터 편의점 판매 - 비즈월드",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnWm1ya1JHbkZSYjJESWNjUGJsa1o0eURiOGIzX0twZDFaWmtuQlR3VG9YQXYzY0kzdUtmVTA1azVEY1dNSXZ6Y0tqUjBfRHNLV01Sa2lNWHV4dEpNNzhiMGg0N000aDQyb3Jv?oc=5",
-      "published": "Wed, 30 Dec 2026 00:25:00 GMT",
+      "title": "[12월 다섯째 주] mashija 이슈 브리핑 – 연말 홈술 인기…편의점 주류 픽업 30% 증가 外 - 마시자 매거진",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPZlBZOElwQXpPX2JUc1V5azV0U1JJRUF2THpuQUhzRFhJaDVDR3lWT1oxMkJ5RTJheS1mbWdKcjJob0x5d3JOSVdESkNybGVXS1FfS3huaERfc1ZSekpsQnQ4R1d3dUdEb3dVY1k4WFVDUGpHVkpvVl9zdTZPZFhWRHRiaHlpcGJMR3VXTnRPOUlaYVF3S05iVXNPV0tLU1JsdjVvR0tyZmsxOWUxVy1MR21HaFd6cGE4dDVOWGNiQW56bEtTcUk1VklyVE82U1QxRGhIeFJWY0lyUTVlSlBGc3ZxSGVCLWotd1Y2Ym50TXQwNm1RTFQxOVBpS1BNMDU1MlEwLUdwVG1vLUZSMFJQQWs5VVF6RV9lLUpXMlRzY3RzM1RRQ2pN?oc=5",
+      "published": "Thu, 31 Dec 2026 01:17:09 GMT",
       "tags": [
         "마트·편의점"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBnWm1ya1JHbkZSYjJESWNjUGJsa1o0eURiOGIzX0twZDFaWmtuQlR3VG9YQXYzY0kzdUtmVTA1azVEY1dNSXZ6Y0tqUjBfRHNLV01Sa2lNWHV4dEpNNzhiMGg0N000aDQyb3Jv?oc=5\""
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwJBVV95cUxPZlBZOElwQXpPX2JUc1V5azV0U1JJRUF2THpuQUhzRFhJaDVDR3lWT1oxMkJ5RTJheS1mbWdKcjJob0x5d3JOSVdESkNybGVXS1FfS3huaERfc1ZSekpsQnQ4R1d3dUdEb3dVY1k4WF"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 편의점 신제품",
-      "title": "카스, ‘카스 슈퍼 라이트’ 출시…프레시 대비 칼로리 40% 낮춰 - 나눔경제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mcUJfMkhTM0RMTjFjdndfdExHUUsxQVIxajlOTVVKMWZFSXFORzBnR2htY2dGck1YdGx2Rmt0TWRfY3d1ZFQzVjlBa0o1V01VVjl6bXZxWkRfeEl3WGF2R0ZEMjJJenBVVHZmZA?oc=5",
-      "published": "Wed, 30 Dec 2026 04:34:13 GMT",
+      "title": "[이번주 신제품] 붉은 양의 해 맞이…한복 케이크·대용량 비빔밥 - 뉴스;트리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mSmpmT0loZVVIMHRjTFhZX0tjUF90bEVDdy1xMktUdlMyQmNyMHhKRVBuMlpTdTVYcThsMFJsNHhTTW9aZkFHcTBocnNYT19QSTN1LVRfYXAxQ09wb0tfQ3RR?oc=5",
+      "published": "Thu, 31 Dec 2026 03:11:51 GMT",
       "tags": [
         "마트·편의점"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9mcUJfMkhTM0RMTjFjdndfdExHUUsxQVIxajlOTVVKMWZFSXFORzBnR2htY2dGck1YdGx2Rmt0TWRfY3d1ZFQzVjlBa0o1V01VVjl6bXZxWkRfeEl3WGF2R0ZEMjJJenBVVHZmZA?oc="
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mSmpmT0loZVVIMHRjTFhZX0tjUF90bEVDdy1xMktUdlMyQmNyMHhKRVBuMlpTdTVYcThsMFJsNHhTTW9aZkFHcTBocnNYT19QSTN1LVRfYXAxQ09wb0tfQ3RR?oc=5\" target=\"_bl"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 편의점 신제품",
+      "title": "CU, '해장한컵'·'포켓몬 핫초코' 등 원컵 신상품 3종 출시 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hZ3poUUdyVXRTR0RLOERNS09LQWhuZ3VhcWFIQTloMXVPNV9JckVJdUVfcnVra2JCQ3NUZndieC1GWXRMN1d3Mnloam8zaEJBTmYzWk1iQ3FtU1HSAWBBVV95cUxQQXBCV1BmTXpVZEQ3RjdVdURwUUlHRU02RG9OVUkxN0NaWFdpLWtHdlRVZVBRMzNkU0hyQnB3dE10RjJhb002dkMyUzA3MVZucDNzWm85cmRJUkpMMUY3WnI?oc=5",
+      "published": "Wed, 30 Dec 2026 23:41:51 GMT",
+      "tags": [
+        "마트·편의점"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hZ3poUUdyVXRTR0RLOERNS09LQWhuZ3VhcWFIQTloMXVPNV9JckVJdUVfcnVra2JCQ3NUZndieC1GWXRMN1d3Mnloam8zaEJBTmYzWk1iQ3FtU1HSAWBBVV95cUxQQXBCV1BmTXpVZE"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 편의점 신제품",
+      "title": "[신상 프로필] 해장국 끓일 필요 없네…뜨거운 물만 붓는 CU '해장한컵' 2종 - 콕스뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Ymxjd21PQnBXbDJVc1hkdklqeUxSdXNSQTcteFhyTXVDWmdfRUcydEY2d2llc21VUmlnOVB2dkd5ckZHNDZYVTAwbzhscXdWd2xSLS1Xclg3eEtpT0lqdTRENW5EZEt4Unc?oc=5",
+      "published": "Thu, 31 Dec 2026 02:25:48 GMT",
+      "tags": [
+        "마트·편의점"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE85Ymxjd21PQnBXbDJVc1hkdklqeUxSdXNSQTcteFhyTXVDWmdfRUcydEY2d2llc21VUmlnOVB2dkd5ckZHNDZYVTAwbzhscXdWd2xSLS1Xclg3eEtpT0lqdTRENW5EZEt4Unc?oc=5\" "
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 편의점 신제품",
+      "title": "[유통] CU, '해장한컵'·'포켓몬 핫초코' 등 원컵 신상품 3종 출시 - 리뷰타임스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxTl9ISE1aS0tCamNIWjdRTWVORTZPUkRpTzVYX283TXA1bXFNSDE5LWJZVHNFTV9kREN4VGJHUmRaeW9UZ1ZaNXc0cUNBbUJWUjh1bUtWV2dUN1JhVTJwUDgzMjE5b2Q1RldLQmVfQVo?oc=5",
+      "published": "Thu, 31 Dec 2026 01:15:08 GMT",
+      "tags": [
+        "마트·편의점"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBxTl9ISE1aS0tCamNIWjdRTWVORTZPUkRpTzVYX283TXA1bXFNSDE5LWJZVHNFTV9kREN4VGJHUmRaeW9UZ1ZaNXc0cUNBbUJWUjh1bUtWV2dUN1JhVTJwUDgzMjE5b2Q1RldLQmVfQV"
     },
     {
       "category": "news",
@@ -803,146 +814,135 @@
     },
     {
       "category": "news",
-      "source": "구글뉴스 · 편의점 신제품",
-      "title": "편의점 떡 매출 급증…파리바게뜨도 새해 '떡 케이크' 도전 - 뉴스프리존",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FZjFvel94dkk1Y2hBU1lSUFdSbEJLWV9wd2V6bUcyZmtqS01tako4SzNIeHU0QmVZODFUYTZHbVhDYzN0TkM0cVIyNGl6Ym84cEw0SVpFaDNkQ212bkVzcW1aZnpkTU9Yc2RobFhJeWY3cFXSAXdBVV95cUxPTG1JZnVsbDhISmx2d1FTQTFnS0lFQmtiWlpfdFBOTDRzbzh0VVUzT01SZ2t3V2VMbEc3TVV2OVAzV2hVRTZadkc2LVdjcno0aUtZQ2hvei1PaEdKY2pUa2tmRFVuNmh5MVUtVFc4TzNxTWpwY293RQ?oc=5",
-      "published": "Tue, 29 Dec 2026 23:45:54 GMT",
+      "source": "구글뉴스 · 면세점",
+      "title": "한국면세점협회, 제12대 회장에 이석구 신세계디에프 대표 선임 - 인천일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rWnZkUzVONkpnb1pGbWhXS05qZUl1Z2p4SUYwdjNBVm9pWlRoeWdsQWpLQUJKTVY0al9jRkRoY2d2d2xtNVpwWDliWmtvQl9ielpjRmFrUXAxWmtSRFJTaEo3YTEwQnFxTXZRVGJzZ0k?oc=5",
+      "published": "Thu, 31 Dec 2026 02:07:00 GMT",
       "tags": [
-        "마트·편의점"
+        "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9FZjFvel94dkk1Y2hBU1lSUFdSbEJLWV9wd2V6bUcyZmtqS01tako4SzNIeHU0QmVZODFUYTZHbVhDYzN0TkM0cVIyNGl6Ym84cEw0SVpFaDNkQ212bkVzcW1aZnpkTU9Yc2RobFhJeW"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 편의점 신제품",
-      "title": "카스 “칼로리 40% 낮춘 신제품 ‘슈퍼 라이트’ 출시” - 직썰",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91SzVnb3R2SzZOODJBekp0SkprcWhqMjZvdmg1bXhFd1NTQkFLQ1Z4RHhJa1I2UHZGMUo4elBwc29DMUw2NjdfRVU3b25NdnhBb3RJb01SNzVfVkg4bVBDcmdiSmR4aU1I0gFsQVVfeXFMUGlCekRrcEZyWlNRTUl4UDB0OGJWTUV6cG9hV0JZUGgtdlVRUmNvanV0Tm50RXU0ZkVablM0dmRyYkhGd3oySmZBblRyR3FVUFNQaV92eTZMd2ZydHNldGtOODR2VmV4MDU5RHV3?oc=5",
-      "published": "Tue, 29 Dec 2026 23:53:05 GMT",
-      "tags": [
-        "마트·편의점"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE91SzVnb3R2SzZOODJBekp0SkprcWhqMjZvdmg1bXhFd1NTQkFLQ1Z4RHhJa1I2UHZGMUo4elBwc29DMUw2NjdfRVU3b25NdnhBb3RJb01SNzVfVkg4bVBDcmdiSmR4aU1I0gFsQVVfeX"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 편의점 신제품",
-      "title": "오비맥주, 저칼로리 신제품 '카스 슈퍼 라이트' 출시 - 데일리바이트",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0hOZ1ZsTkt6czc2SnJxb09WZnAzTlNEa3oxdzF5LWlZTGtQUk03bFhidU93UUZ0T1FrWXBsWG1CUmVHS3AwNm1abFg4WEE1YTR5a3dNbUhIeG45MkVYQXNqRGhrczNCcG80U2lxeWtJRFpEOVRnNm5qZ2w3U1RSd2xjM2NPdw?oc=5",
-      "published": "Wed, 30 Dec 2026 01:11:04 GMT",
-      "tags": [
-        "마트·편의점"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0hOZ1ZsTkt6czc2SnJxb09WZnAzTlNEa3oxdzF5LWlZTGtQUk03bFhidU93UUZ0T1FrWXBsWG1CUmVHS3AwNm1abFg4WEE1YTR5a3dNbUhIeG45MkVYQXNqRGhrczNCcG80U2lxeW"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 편의점 신제품",
-      "title": "세븐일레븐, 붉은 양의 해 맞아 '의기양양' 간편식…중량 30%↑ - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wZHZvZWVFMmlOR0ZwNDRpSlpKYk1KOHQ5OHZ1RDhrSDl5LWpaYTQzMEJkc0UxN2M1cFRFUEpDT2ZTaXBhUzFYOW5DLW51b1pBS3EtREViXzJ6Q2h5UnA0RNIBeEFVX3lxTFA5aXR4ZGp1TEFFRDJNMzNGYUY0bXl6M1NCNzJJbS1FRkFMTU9ZeFM1emw4OXNualRYTFZKNjVfVzkwSnE2ZU5lbWFOSHNFM28wVGdRS2MyYnhNLXNhX2dwQVRvV0pXM2puS2c2cEJXTlJmV0g0RUtXVw?oc=5",
-      "published": "Tue, 29 Dec 2026 23:48:54 GMT",
-      "tags": [
-        "마트·편의점"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wZHZvZWVFMmlOR0ZwNDRpSlpKYk1KOHQ5OHZ1RDhrSDl5LWpaYTQzMEJkc0UxN2M1cFRFUEpDT2ZTaXBhUzFYOW5DLW51b1pBS3EtREViXzJ6Q2h5UnA0RNIBeEFVX3lxTFA5aXR4ZG"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1rWnZkUzVONkpnb1pGbWhXS05qZUl1Z2p4SUYwdjNBVm9pWlRoeWdsQWpLQUJKTVY0al9jRkRoY2d2d2xtNVpwWDliWmtvQl9ielpjRmFrUXAxWmtSRFJTaEo3YTEwQnFxTXZRVGJzZ0"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 면세점",
-      "title": "한국공항공사, 지방공항 면세점에 ‘황금빛 행운’…2000만원 상당 골드바 증정 - 뉴스N제주",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jYjRwVFUyLURtM3ZkRlpnelM1RGlFNFVJMUFQd0Ztb2tOYXpaeUdtYXBqUlQzaXdWU0hFLVNTRzM0X3BDVS02UndxZkFkdW9lTkxHNmVvbS1PNGxjanhVZmFTdkVKWEk?oc=5",
-      "published": "Wed, 30 Dec 2026 14:52:11 GMT",
+      "title": "신세계면세점, 캐세이와 아시아 마일즈 2배 적립 행사 - 스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rN0RqNGI2alo2WVpJM1hVWFhZQjlxT1o5X3pXV2tsUEZfelZxQV83N0h1Q1B2TzI3UldHMlpCeFZhRmpSZ1hwcGFqR0NXSTNjVFQyVTRhczhCQ2xlNUtEY0VZYUtDSTE1X3E5eWhET3ZZb0nSAXdBVV95cUxNZWVvVzF5WmEtRlgyNnhib3FTenVxYjZWYkhfbndXTHg4Yzk3UzB5eUtlZVFrVWVRd0JJNmltZWJnY0FWcUVpbUYweVJPMU93RHVUX1hSbThSb3NpbXZkQmIxZDNvRzUxM0FVaVA2M0QwRlhNd0Ntaw?oc=5",
+      "published": "Thu, 31 Dec 2026 02:50:29 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jYjRwVFUyLURtM3ZkRlpnelM1RGlFNFVJMUFQd0Ztb2tOYXpaeUdtYXBqUlQzaXdWU0hFLVNTRzM0X3BDVS02UndxZkFkdW9lTkxHNmVvbS1PNGxjanhVZmFTdkVKWEk?oc=5\" targ"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1rN0RqNGI2alo2WVpJM1hVWFhZQjlxT1o5X3pXV2tsUEZfelZxQV83N0h1Q1B2TzI3UldHMlpCeFZhRmpSZ1hwcGFqR0NXSTNjVFQyVTRhczhCQ2xlNUtEY0VZYUtDSTE1X3E5eWhET3"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 면세점",
-      "title": "외국인 더 왔는데 덜 샀다…환율 하락 겹친 면세점, 매출 올해 최저 - Daum",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fRWRFdTMxX2JoanVydTFqUExyNFVpdUtVVHdVWVJDS1ZpNDEzQjVMaGkydFdkLUMxQ0MwUDBtRWdHT1FzYmc?oc=5",
-      "published": "Wed, 30 Dec 2026 07:36:53 GMT",
+      "title": "(주)신세계디에프 이석구 대표이사, 한국면세점협회 제12대 회장 취임 - 한국세정신문",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zOEdxMkdILU51STBVdGZNSmRBWFZ1QTUzOHVKYzlrMEtqWThPT24tUzU1WU5vRDRiQXJ0RUpSM0dudUNqWXo2WkhyNUhkT2tkYmU4Nng1T0JmNll5WEd3?oc=5",
+      "published": "Thu, 31 Dec 2026 01:11:17 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fRWRFdTMxX2JoanVydTFqUExyNFVpdUtVVHdVWVJDS1ZpNDEzQjVMaGkydFdkLUMxQ0MwUDBtRWdHT1FzYmc?oc=5\" target=\"_blank\">외국인 더 왔는데 덜 샀다…환율 하락 겹친 면세점, 매출 "
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zOEdxMkdILU51STBVdGZNSmRBWFZ1QTUzOHVKYzlrMEtqWThPT24tUzU1WU5vRDRiQXJ0RUpSM0dudUNqWXo2WkhyNUhkT2tkYmU4Nng1T0JmNll5WEd3?oc=5\" target=\"_blank\""
     },
     {
       "category": "news",
       "source": "구글뉴스 · 면세점",
-      "title": "한국공항공사, 면세점 프로모션 당첨자 경품 전달식 개최 - 뉴스21 통신",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dmFRV1JSNnAzT09QRHZUWWJ2QlhnY3FUME9QaklSeDVVdnIzT1hqSUtjVnBULTdOTTZ6WjBrS3FhRF9sYVdjS2JYa292b0E5TTdtMVF3?oc=5",
-      "published": "Wed, 30 Dec 2026 09:07:49 GMT",
+      "title": "한국면세점협회 제12대 회장에 이석구 신세계디에프 대표 선임 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sV0lkSDRLU0xFZUs1TGFzX1BYb3Y1VFA1WE5jbmxvTVdkTEMtaWl3Tnp0R0ItcDN2S0lqdjNrM0JNWmRESDQwYjJndEx4cWMtSnFoV3pYQ3JaWmJ2VjZkSUFESVRkVGJuc0dWbURDSnc?oc=5",
+      "published": "Thu, 31 Dec 2026 00:32:30 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dmFRV1JSNnAzT09QRHZUWWJ2QlhnY3FUME9QaklSeDVVdnIzT1hqSUtjVnBULTdOTTZ6WjBrS3FhRF9sYVdjS2JYa292b0E5TTdtMVF3?oc=5\" target=\"_blank\">한국공항공사, 면세점"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9sV0lkSDRLU0xFZUs1TGFzX1BYb3Y1VFA1WE5jbmxvTVdkTEMtaWl3Tnp0R0ItcDN2S0lqdjNrM0JNWmRESDQwYjJndEx4cWMtSnFoV3pYQ3JaWmJ2VjZkSUFESVRkVGJuc0dWbURDSn"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 면세점",
-      "title": "신세계면세점, ‘2027 코리아그랜드세일’ K-브랜드 존 운영 - 글로벌뉴스통신GNA",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrNGNKaFh6bzFOM0tCRkRPRTNaZEdBWVJtX1RnYkhKQkpta1o4ZGx5RHVUX25SXzh6MDdkMUdYanVkbUF1RUVlQjh2ME5fYVVZQTRNS1FvT2J1OUY2b1RZdktSTFVsbkxLYTZIWmwzcDNTTTdZ?oc=5",
-      "published": "Wed, 30 Dec 2026 10:21:22 GMT",
+      "title": "신세계면세점, 캐세이와 마일리지 2배 적립 행사…글로벌 여행객 공략 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JS09VclhBWXZqVU5STnRESFo0cDlTa1RtSmJOLVJLYUNQOVN5VlJ1OUh1UUJHZTh0dzhwOE5GU0hfUkxPdDFMVDBpQmdpRnBrS0pFNDhUWG9qZ21hT3VVS2ZPUzk?oc=5",
+      "published": "Thu, 31 Dec 2026 02:08:41 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBrNGNKaFh6bzFOM0tCRkRPRTNaZEdBWVJtX1RnYkhKQkpta1o4ZGx5RHVUX25SXzh6MDdkMUdYanVkbUF1RUVlQjh2ME5fYVVZQTRNS1FvT2J1OUY2b1RZdktSTFVsbkxLYTZIWmwzcD"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JS09VclhBWXZqVU5STnRESFo0cDlTa1RtSmJOLVJLYUNQOVN5VlJ1OUh1UUJHZTh0dzhwOE5GU0hfUkxPdDFMVDBpQmdpRnBrS0pFNDhUWG9qZ21hT3VVS2ZPUzk?oc=5\" target=\""
     },
     {
       "category": "news",
       "source": "구글뉴스 · 면세점",
-      "title": "신라면세점 수수료 50.23%…중소 납품업체에 더 무거운 유통비용의 덫 - 뉴시안",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BckQxcGJrVklfNEJodHZrdWYzNmJzTW1NU3hIZEJXWTNrVE9ZQmNjb3JvX0p0TVF3bF8zdGpvcjdjcTVEYmxFQnF3S2E0czVsRHFtaXNycWJESE5KY0ZBMHdnSmVXRXotNHMyag?oc=5",
-      "published": "Wed, 30 Dec 2026 06:39:24 GMT",
+      "title": "한국면세점협회장에 이석구 신세계디에프 대표… 산업 경쟁력 강화 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hUlROTUVheHFCU3E4bmp5VGdzSVg1UXQ2WHktWUlFQld5TTFxYTJ4RXp1b3NwMHRmMkVRZkFGVDBOVE5zN05GczVYVUFNdmRCeHAxakdETml5dw?oc=5",
+      "published": "Thu, 31 Dec 2026 02:10:00 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1BckQxcGJrVklfNEJodHZrdWYzNmJzTW1NU3hIZEJXWTNrVE9ZQmNjb3JvX0p0TVF3bF8zdGpvcjdjcTVEYmxFQnF3S2E0czVsRHFtaXNycWJESE5KY0ZBMHdnSmVXRXotNHMyag?oc="
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hUlROTUVheHFCU3E4bmp5VGdzSVg1UXQ2WHktWUlFQld5TTFxYTJ4RXp1b3NwMHRmMkVRZkFGVDBOVE5zN05GczVYVUFNdmRCeHAxakdETml5dw?oc=5\" target=\"_blank\">한국면세점"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 면세점",
-      "title": "주식회사 OG9, 국내 면세점 유통사업 확대…글로벌 브랜드 유통 경쟁력 강화 - 중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwanFUdnduRlI3SElNdFBIMHFUdnhrdU5ZUDFHR1I0cUduRGxlS3Y4YVJoRzVjblhMZ0VFS0RYZzBKN1IteTNGTXFQN25lc2Z3N1lrYlZR?oc=5",
-      "published": "Wed, 30 Dec 2026 07:22:54 GMT",
+      "title": "경복궁면세점, 인천·부산 소외계층에 1500만원 기부 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mT1ZhNU1EeF9rSjcwaGVjSlpDekZUMXdBcmZrbUpMc3NtT09vM0o1ME91WlcxZk1VVWdRMVdLR2hzamNHcy1LWGV5M0s5elFLNkhucw?oc=5",
+      "published": "Thu, 31 Dec 2026 00:47:00 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwanFUdnduRlI3SElNdFBIMHFUdnhrdU5ZUDFHR1I0cUduRGxlS3Y4YVJoRzVjblhMZ0VFS0RYZzBKN1IteTNGTXFQN25lc2Z3N1lrYlZR?oc=5\" target=\"_blank\">주식회사 OG9, 국"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mT1ZhNU1EeF9rSjcwaGVjSlpDekZUMXdBcmZrbUpMc3NtT09vM0o1ME91WlcxZk1VVWdRMVdLR2hzamNHcy1LWGV5M0s5elFLNkhucw?oc=5\" target=\"_blank\">경복궁면세점, 인천·부산"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 면세점",
-      "title": "한국공항공사 \"지방공항 면세점 활성화\" - 뉴스락",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nbjJQdjEtZVRINGg3c2NETmRKYmdUU05UNlQtN3hwNENOQ3lncFNFQ29EQi1kZVZSY3hfV1Uzb2dLWWNHbEtfMzBQb1ZoU1NsaFF1RkNMYnNEVVpQMkhCSnpFLVNfZ24yTmRscw?oc=5",
-      "published": "Wed, 30 Dec 2026 06:39:26 GMT",
+      "title": "신세계면세점, 글로벌 항공사와 협업…면세 쇼핑·여행 연계 혜택 강화 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyNEtFLS1ralAwYTNlRXB6QWFzSi14dDJxdGtIYnJCcXl3ekFqbm1LcmFod3Zfb09oaWdtdkhIaWdCNHd4V2NzZmRfbXBkam9OTDZaaGpMcUhSOGZDNEtjQ3F0VjJmQlMteGN0QVcwNDVwMW8?oc=5",
+      "published": "Thu, 31 Dec 2026 02:14:23 GMT",
       "tags": [
         "백화점·면세"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1nbjJQdjEtZVRINGg3c2NETmRKYmdUU05UNlQtN3hwNENOQ3lncFNFQ29EQi1kZVZSY3hfV1Uzb2dLWWNHbEtfMzBQb1ZoU1NsaFF1RkNMYnNEVVpQMkhCSnpFLVNfZ24yTmRscw?oc="
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 면세점",
-      "title": "롯데면세점, '코리아그랜드세일' 맞아 외국인 쇼핑 혜택 마련 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qNXVpWVQ2V2c4R0pGZ2RXSWxIbUVOU0lhZEdUR3JKZlNLTE1RM1U4QkpDWXM5QV96bE1QcHdmZlI5NXRDZmZQRFBiUFpRbEpOTkJyWDVJR0JJU2c?oc=5",
-      "published": "Tue, 29 Dec 2026 23:34:58 GMT",
-      "tags": [
-        "백화점·면세"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qNXVpWVQ2V2c4R0pGZ2RXSWxIbUVOU0lhZEdUR3JKZlNLTE1RM1U4QkpDWXM5QV96bE1QcHdmZlI5NXRDZmZQRFBiUFpRbEpOTkJyWDVJR0JJU2c?oc=5\" target=\"_blank\">롯데면세"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFAyNEtFLS1ralAwYTNlRXB6QWFzSi14dDJxdGtIYnJCcXl3ekFqbm1LcmFod3Zfb09oaWdtdkhIaWdCNHd4V2NzZmRfbXBkam9OTDZaaGpMcUhSOGZDNEtjQ3F0VjJmQlMteGN0QVcwND"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 식품업계",
-      "title": "오늘부터 간장·식용유도 GMO 표시 의무화…식품업계, 원가 부담 가중 - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03R0VxLTg3OTYzREt0RFFVT0ROTlJsWGFYclBGZ2sxcjNOSUJiOWUxNWVBWlI2bl9sRld0WUktNGZXSndRUjdpVV9TWWV5U0R4bEZKVQ?oc=5",
-      "published": "Wed, 30 Dec 2026 20:00:00 GMT",
+      "title": "채소·과일값 내렸는데 가공식품 4%↑…유통·식품업계 새해도 ‘가격 딜레마’ - 뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUzNpUUVjM1p1UFdGY3JTUXBDbUQzeTg5bWtNTkJCUXBKTW1oYzhobDlZYXA4UGhiTW16a2V3LVJfRi16OHhuNy1OUnpXREt4eDBHazc2akcxZTFMZlJxTEhKLTNVdTk2VlhvRw?oc=5",
+      "published": "Wed, 30 Dec 2026 23:50:34 GMT",
       "tags": [
         "F&B·식품"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE03R0VxLTg3OTYzREt0RFFVT0ROTlJsWGFYclBGZ2sxcjNOSUJiOWUxNWVBWlI2bl9sRld0WUktNGZXSndRUjdpVV9TWWV5U0R4bEZKVQ?oc=5\" target=\"_blank\">오늘부터 간장·식용유도 "
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUzNpUUVjM1p1UFdGY3JTUXBDbUQzeTg5bWtNTkJCUXBKTW1oYzhobDlZYXA4UGhiTW16a2V3LVJfRi16OHhuNy1OUnpXREt4eDBHazc2akcxZTFMZlJxTEhKLTNVdTk2VlhvRw?oc="
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 식품업계",
+      "title": "[굿모닝! 31일 식품업계 소식] 삼양라운드스퀘어·삼립·스타벅스·파리바게뜨·정관장 - 굿모닝경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBybElmanczNkxkMEhuRDltUkhnVUd4WjlvRUp2SHRqUzNEVkowLXRyUFVPYU1pOFlwWHVIWUotZlVjQWNPb0pBUVA0R3p5cktYNUFPa2tzMjl5djVDNVpVUzRsblc2SXZCX09yVg?oc=5",
+      "published": "Thu, 31 Dec 2026 02:41:32 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBybElmanczNkxkMEhuRDltUkhnVUd4WjlvRUp2SHRqUzNEVkowLXRyUFVPYU1pOFlwWHVIWUotZlVjQWNPb0pBUVA0R3p5cktYNUFPa2tzMjl5djVDNVpVUzRsblc2SXZCX09yVg?oc="
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 식품업계",
+      "title": "롯데웰푸드, 원가 부담에 일부 제품 인상…식품업계 조정 이어져 - 라이센스뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Mejc3Qmp3SW5fbE5jUU16R0ZFVnlESlN4MFZ5cWNfYzB1cV9uQ3d4bDV6TWhmT2p5blM2Rmg1NkZRbVgyLXUtZmxXQ2k2NU9mNkRLRlJaaHdqY3pOLVhlclQ3dllBMlpwX3dz?oc=5",
+      "published": "Thu, 31 Dec 2026 01:46:51 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9Mejc3Qmp3SW5fbE5jUU16R0ZFVnlESlN4MFZ5cWNfYzB1cV9uQ3d4bDV6TWhmT2p5blM2Rmg1NkZRbVgyLXUtZmxXQ2k2NU9mNkRLRlJaaHdqY3pOLVhlclQ3dllBMlpwX3dz?oc=5\""
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 식품업계",
+      "title": "[신년사] 강대일 식품저널 발행인 “AI 대전환 시대 식품산업 현장과 독자의 나침반 노력” - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kM1ZtdWlUTkRrX19fT2RJWm8zWUh4MDItelRFQ25WeU0zSW1LQTRVOTI1bk96S3AyVTNXakNrd1hRZVU3UzdTYTlJekFmQTV3UTdOaUNVVTlHWUR3dkZUbVhpRFYydFZVVi1IUFBn?oc=5",
+      "published": "Thu, 31 Dec 2026 00:03:31 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9kM1ZtdWlUTkRrX19fT2RJWm8zWUh4MDItelRFQ25WeU0zSW1LQTRVOTI1bk96S3AyVTNXakNrd1hRZVU3UzdTYTlJekFmQTV3UTdOaUNVVTlHWUR3dkZUbVhpRFYydFZVVi1IUFBn?o"
     },
     {
       "category": "news",
@@ -958,6 +958,28 @@
     {
       "category": "news",
       "source": "구글뉴스 · 식품업계",
+      "title": "오늘부터 간장·식용유도 GMO 표시 의무화…식품업계, 원가 부담 가중 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03R0VxLTg3OTYzREt0RFFVT0ROTlJsWGFYclBGZ2sxcjNOSUJiOWUxNWVBWlI2bl9sRld0WUktNGZXSndRUjdpVV9TWWV5U0R4bEZKVQ?oc=5",
+      "published": "Wed, 30 Dec 2026 20:00:00 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE03R0VxLTg3OTYzREt0RFFVT0ROTlJsWGFYclBGZ2sxcjNOSUJiOWUxNWVBWlI2bl9sRld0WUktNGZXSndRUjdpVV9TWWV5U0R4bEZKVQ?oc=5\" target=\"_blank\">오늘부터 간장·식용유도 "
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 식품업계",
+      "title": "새해 벽두부터 먹거리 가격 줄인상... 롯데웰푸드도 인상 대열 합류 - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pb3ZjWTlDSVBoQXVQZDlhVzR3T0Qzb3o0alh0aWhmYWV3Z3k2ZEZpcmp5dl9tT3dESjNpWXJ5eDVteVJEWGl4ZHpUYjlBOGY2VnVaWjNETWxFSFBNcUZDM01wR1hJRmdO?oc=5",
+      "published": "Thu, 31 Dec 2026 01:11:32 GMT",
+      "tags": [
+        "F&B·식품"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pb3ZjWTlDSVBoQXVQZDlhVzR3T0Qzb3o0alh0aWhmYWV3Z3k2ZEZpcmp5dl9tT3dESjNpWXJ5eDVteVJEWGl4ZHpUYjlBOGY2VnVaWjNETWxFSFBNcUZDM01wR1hJRmdO?oc=5\" tar"
+    },
+    {
+      "category": "news",
+      "source": "구글뉴스 · 식품업계",
       "title": "'K커피믹스 시대' 연 식품업계 대부 - 파이낸셜뉴스",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MU09TQlZwcm5BWllxMW1keFphM3RmcmdMZUNBNFJYVHBBbjQxeDNiNDZPYm5paEwwS3NSczNPOVpWdWxoOUphaEVBYURpdUNKS1haN2hYVTQ5dw?oc=5",
       "published": "Wed, 30 Dec 2026 12:26:57 GMT",
@@ -968,124 +990,95 @@
     },
     {
       "category": "news",
-      "source": "구글뉴스 · 식품업계",
-      "title": "식품업계 개인정보 유출 ‘도미노’…보안 투자·위탁업체 관리 이중 과제 - 에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rT2FnMTlwaDUycTFmLVB1RFF4VGstdEdIUExub1NXM3R3cC1mcDM2UUIxUGVMaGNKb1NCUUNMUjlvd2M0XzBoQXdsNkl6VGptS1E4WElPeVl3VUU?oc=5",
-      "published": "Wed, 30 Dec 2026 06:00:00 GMT",
+      "source": "구글뉴스 · 공정거래위원회 유통",
+      "title": "공정위, 2026년도 유통분야 납품업체 서면실태조사 결과 발표 - www.intn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oVnR3SFAzdGNYallSYU0tWkF1QUF1RXdUaVRlX2ZFNzA0WDZ3REFiUzhkT3hlekMweHQxZ242Z29DS3FWMFh4dU9jTTRVWXdyTjQ2N2wwb3piNmJaVGdrY0xPd0Z3amt5V2c?oc=5",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
       "tags": [
-        "F&B·식품"
+        "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rT2FnMTlwaDUycTFmLVB1RFF4VGstdEdIUExub1NXM3R3cC1mcDM2UUIxUGVMaGNKb1NCUUNMUjlvd2M0XzBoQXdsNkl6VGptS1E4WElPeVl3VUU?oc=5\" target=\"_blank\">식품업계"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 식품업계",
-      "title": "간장·식용유에 붙는 ‘GMO’…원료부터 생산설비까지 부담 커진 식품업계 - 쿠키뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZNTJaNkJ3WGRBendSanZxVkNjMWN3VGlOOURzaFk0NW83M2ZoM2ZDMDVVSUw1eHBZcW85bkxBQ2pQZm04N3FRRjZaZnQtT2VGYkt1QkdSVmpMMVlZVjJkaTAwNA?oc=5",
-      "published": "Wed, 30 Dec 2026 21:00:07 GMT",
-      "tags": [
-        "F&B·식품"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZNTJaNkJ3WGRBendSanZxVkNjMWN3VGlOOURzaFk0NW83M2ZoM2ZDMDVVSUw1eHBZcW85bkxBQ2pQZm04N3FRRjZaZnQtT2VGYkt1QkdSVmpMMVlZVjJkaTAwNA?oc=5\" target=\"_"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 식품업계",
-      "title": "오뚜기·매일유업 등 식품업계 줄줄이 해킹‥동일 콜센터 이용 - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wdDlkRE1obzU0ZkZ4M2FYWXljbmpjMG10OFdtREo2T0c2d05mMGMtaUlVU25hZ3dUSGNONGZJM0lteHM1NTNGbFpoV3g3QTRRYnpLMzFsQmtPRmR1NmxFNjNEVlVPRG1EckdtQlJmeG5RaFRHbXfSAXZBVV95cUxQcmlFSjYtcUhvTDlReTBpZzdCVlRMVF9mUHU2OWhNazVwQ3pfVEctRDluQlgtZjdOZmljNEJQOUxwRzBZVVUzd2lWOHFmUkN2azI5WFRsbXNNTFdCbzAwbUp2dEI2bERTQmJqTFZVUS1zV1BQSHhn?oc=5",
-      "published": "Wed, 30 Dec 2026 00:54:04 GMT",
-      "tags": [
-        "F&B·식품"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5wdDlkRE1obzU0ZkZ4M2FYWXljbmpjMG10OFdtREo2T0c2d05mMGMtaUlVU25hZ3dUSGNONGZJM0lteHM1NTNGbFpoV3g3QTRRYnpLMzFsQmtPRmR1NmxFNjNEVlVPRG1EckdtQlJmeG"
-    },
-    {
-      "category": "news",
-      "source": "구글뉴스 · 식품업계",
-      "title": "日 식품업계, 소비세 인하 앞두고 줄줄이 가격 인상…감세 효과 반감 우려 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iUUF2d0lTVnZJczF5d093YjU4VFdtU0RfR3JBTkZjVkU0RmxBRm5Wczh4LU9BS2NsZU1sanIzRkU2T3pMMHYxVU9jQVBfdFc3SEUyLXRiLVMtT0s5ZlY5enRDbXFwcUVWY3JpYWtlaFBVc2t1ZjZ0MNIBeEFVX3lxTE9iUUF2d0lTVnZJczF5d093YjU4VFdtU0RfR3JBTkZjVkU0RmxBRm5Wczh4LU9BS2NsZU1sanIzRkU2T3pMMHYxVU9jQVBfdFc3SEUyLXRiLVMtT0s5ZlY5enRDbXFwcUVWY3JpYWtlaFBVc2t1ZjZ0MA?oc=5",
-      "published": "Wed, 30 Dec 2026 04:04:25 GMT",
-      "tags": [
-        "F&B·식품"
-      ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9iUUF2d0lTVnZJczF5d093YjU4VFdtU0RfR3JBTkZjVkU0RmxBRm5Wczh4LU9BS2NsZU1sanIzRkU2T3pMMHYxVU9jQVBfdFc3SEUyLXRiLVMtT0s5ZlY5enRDbXFwcUVWY3JpYWtlaF"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1oVnR3SFAzdGNYallSYU0tWkF1QUF1RXdUaVRlX2ZFNzA0WDZ3REFiUzhkT3hlekMweHQxZ242Z29DS3FWMFh4dU9jTTRVWXdyTjQ2N2wwb3piNmJaVGdrY0xPd0Z3amt5V2c?oc=5\" "
     },
     {
       "category": "news",
       "source": "구글뉴스 · 공정거래위원회 유통",
-      "title": "대형 유통업체 판매수수료 낮췄는데…중소·대기업 격차 확대 - 경기일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVVlySVdjVnM3VW53SThTaGpsZjMteUwtQzhZWWxqeVZsZzVoMEFOUUhXVnVLSzYwZ0w3d2N6V2piQjFVMUZCOEdSbVN6Rzh1eDBTUkZ3QmNfeFk?oc=5",
-      "published": "Wed, 30 Dec 2026 08:52:34 GMT",
+      "title": "온라인쇼핑몰 납품업체, 거래 관행 개선 체감 '후퇴' - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fbXRDY2h1RXF4QlN3QjVXZkZ1ZG1KWEV3cWEyaVhCZ0MzQlhrTUpXLUtiLWMtVFR4U3hmSV9kSkktZlRwR0xmX085bi1CYTVSQWw0MHlxTFF4UW85LURnUdIBYEFVX3lxTE1fbXRDY2h1RXF4QlN3QjVXZkZ1ZG1KWEV3cWEyaVhCZ0MzQlhrTUpXLUtiLWMtVFR4U3hmSV9kSkktZlRwR0xmX085bi1CYTVSQWw0MHlxTFF4UW85LURnUQ?oc=5",
+      "published": "Thu, 31 Dec 2026 01:00:01 GMT",
       "tags": [
+        "이커머스",
         "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVVlySVdjVnM3VW53SThTaGpsZjMteUwtQzhZWWxqeVZsZzVoMEFOUUhXVnVLSzYwZ0w3d2N6V2piQjFVMUZCOEdSbVN6Rzh1eDBTUkZ3QmNfeFk?oc=5\" target=\"_blank\">대형 유"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fbXRDY2h1RXF4QlN3QjVXZkZ1ZG1KWEV3cWEyaVhCZ0MzQlhrTUpXLUtiLWMtVFR4U3hmSV9kSkktZlRwR0xmX085bi1CYTVSQWw0MHlxTFF4UW85LURnUdIBYEFVX3lxTE1fbXRDY2"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 공정거래위원회 유통",
-      "title": "유통업체 수수료 낮아졌지만…대·중소기업 부담 격차 더 벌어져 - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGMxRW1GcDB3VGM5d1Jhbm5SWlJab3Nxa056WFZMVDE0TVdteWFmRk8yWkNYdTdUTVNIb0Y1S08wMUdOY0txX0FFeDNtTUREMFVfc1R6SWpCeU9nVnYwSUl0M3BxVmoxRm1JeG9HOEppOHlHdzJwTWcyR3dmdFJoRQ?oc=5",
-      "published": "Wed, 30 Dec 2026 07:06:34 GMT",
+      "title": "백화점·대형마트보다 심각한 온라인쇼핑몰 불공정거래 - 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wOHRUeEJzWVN1Uy1RYzVySEh1TXZ6YmVvMlhOdzVBbFkwTWowNkt6bXlac0pSSHhmdmd0cFUzWExJUnh0SGNaNkFmNnc3UHUzemhvYWRLaWpsWjMwb3p2NzI0eUduc3o5VGc?oc=5",
+      "published": "Thu, 31 Dec 2026 03:00:00 GMT",
       "tags": [
+        "백화점·면세",
+        "마트·편의점",
+        "이커머스",
         "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGMxRW1GcDB3VGM5d1Jhbm5SWlJab3Nxa056WFZMVDE0TVdteWFmRk8yWkNYdTdUTVNIb0Y1S08wMUdOY0txX0FFeDNtTUREMFVfc1R6SWpCeU9nVnYwSUl0M3BxVmoxRm1JeG9HOE"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5wOHRUeEJzWVN1Uy1RYzVySEh1TXZ6YmVvMlhOdzVBbFkwTWowNkt6bXlac0pSSHhmdmd0cFUzWExJUnh0SGNaNkFmNnc3UHUzemhvYWRLaWpsWjMwb3p2NzI0eUduc3o5VGc?oc=5\" "
     },
     {
       "category": "news",
       "source": "구글뉴스 · 공정거래위원회 유통",
-      "title": "공정위, 대형 유통업체 판매수수료율 등 실태조사 결과 발표 - Daily NTN",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uRDFQSGpoZkttOVdIell3bVZ0QXE2NnI3bDQ5ZldaQnZMU1NadjRMb1QzZzZ5YktCTWx4MEJUNEgyUlNneGlRRzlqcU5oaDhjaWxUN1pOU09zTHJqTlMwdzl5SDdRU2RGakE?oc=5",
-      "published": "Wed, 30 Dec 2026 01:49:04 GMT",
+      "title": "온라인몰 한 곳에 납품하는 업체 47% \"불공정행위 경험\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fRmNsV003NXJJYkV3V2FOZC1EdHhCbXVJd05uTUlnbTREb0RVNDBDM2tPQ3lTY0o1c0JKYlA0TlNTcnd2bkhfbzYxNUZvSlYxMXFiY3ZLWm83UUlfdGxSdA?oc=5",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
       "tags": [
         "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5uRDFQSGpoZkttOVdIell3bVZ0QXE2NnI3bDQ5ZldaQnZMU1NadjRMb1QzZzZ5YktCTWx4MEJUNEgyUlNneGlRRzlqcU5oaDhjaWxUN1pOU09zTHJqTlMwdzl5SDdRU2RGakE?oc=5\" "
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fRmNsV003NXJJYkV3V2FOZC1EdHhCbXVJd05uTUlnbTREb0RVNDBDM2tPQ3lTY0o1c0JKYlA0TlNTcnd2bkhfbzYxNUZvSlYxMXFiY3ZLWm83UUlfdGxSdA?oc=5\" target=\"_blan"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 공정거래위원회 유통",
-      "title": "대형 유통업체 판매수수료 낮아졌지만…중소·대기업 격차 확대 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRTA1c3hMc1V2b2c4NVJRaU5nU1pjeTV2eWJnQWZEeVNrQklJakNTWWxwWkNkZVNmaTI4OEJUNTgzX3A2QnNsczd3N183OVM3ZGc?oc=5",
-      "published": "Wed, 30 Dec 2026 02:00:15 GMT",
+      "title": "온라인몰 납품업체, 거래처 1곳이면 47%가 불공정행위 경험 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xZ050WjFWc055UVNTa2NxWTZ5RlZSS2RhQUtmWVI3U3haWDVJb0I2N3ltS3hFd0UtSHVvQ0VxMHM2b3VEWEJSclhQY0stN1BiSWRSTw?oc=5",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
       "tags": [
         "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRTA1c3hMc1V2b2c4NVJRaU5nU1pjeTV2eWJnQWZEeVNrQklJakNTWWxwWkNkZVNmaTI4OEJUNTgzX3A2QnNsczd3N183OVM3ZGc?oc=5\" target=\"_blank\">대형 유통업체 판매수수료 낮아"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xZ050WjFWc055UVNTa2NxWTZ5RlZSS2RhQUtmWVI3U3haWDVJb0I2N3ltS3hFd0UtSHVvQ0VxMHM2b3VEWEJSclhQY0stN1BiSWRSTw?oc=5\" target=\"_blank\">온라인몰 납품업체, 거래"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 공정거래위원회 유통",
-      "title": "대형 유통업체 판매수수료율 하락…중소·대기업 부담 격차는 확대 - KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXX3Baa21seDgxaVp2REpNRExzYUFHU05fV0JWNm1GOFJKN0IxdlVVeGdTVTZDNGduaWVESEdEVWZ1M1ZiTC1PSG9OOThuVGVESWUwcHlLMVdpdWM?oc=5",
-      "published": "Wed, 30 Dec 2026 01:47:00 GMT",
+      "title": "온라인몰 거래처 1곳에 납품하는 업체 47% “불공정행위 경험” - 쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NT2ZPRF9jME55UlE1Vm1SQndPY0xhLXFTZnFRWk8xTmlsckpfWkI3bllZNlA3TE5hLU5yNzVFSkU4UGpyajMxZW13S3FVSXZBc1BZUjBnMUVqVThJS204WTFzNA?oc=5",
+      "published": "Thu, 31 Dec 2026 02:11:07 GMT",
       "tags": [
         "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXX3Baa21seDgxaVp2REpNRExzYUFHU05fV0JWNm1GOFJKN0IxdlVVeGdTVTZDNGduaWVESEdEVWZ1M1ZiTC1PSG9OOThuVGVESWUwcHlLMVdpdWM?oc=5\" target=\"_blank\">대형 유"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NT2ZPRF9jME55UlE1Vm1SQndPY0xhLXFTZnFRWk8xTmlsckpfWkI3bllZNlA3TE5hLU5yNzVFSkU4UGpyajMxZW13S3FVSXZBc1BZUjBnMUVqVThJS204WTFzNA?oc=5\" target=\"_"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 공정거래위원회 유통",
-      "title": "대형유통 판매수수료 소폭 하락했지만 - 중소기업신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53QWJLY3psOFc5U25pNlJIaHlvMkk3UEJEZklWdVVCbDl5LTEwUFJiRl92S19CNFJwOHVMZUFfOHZrd0IteWt1b2NReEp4b1RKRTZCWVhJeWJJQjhxWGlQZHRlNG1GZ0FOYk9oejVn?oc=5",
-      "published": "Wed, 30 Dec 2026 02:07:12 GMT",
+      "title": "'거래처 1곳' 납품업체 47% \"불공정행위 1회 이상 경험\" - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01S0w1U1ExV1NWWklvSmwzMWVUaVcyT2h3MFhTOERTeUVFRDlvcHJZVnE3bXVZQUNPQV91dlFyelh0Z1RHWjhTNHI0SzYzUU5jSldqcw?oc=5",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
       "tags": [
         "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE53QWJLY3psOFc5U25pNlJIaHlvMkk3UEJEZklWdVVCbDl5LTEwUFJiRl92S19CNFJwOHVMZUFfOHZrd0IteWt1b2NReEp4b1RKRTZCWVhJeWJJQjhxWGlQZHRlNG1GZ0FOYk9oejVn?o"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE01S0w1U1ExV1NWWklvSmwzMWVUaVcyT2h3MFhTOERTeUVFRDlvcHJZVnE3bXVZQUNPQV91dlFyelh0Z1RHWjhTNHI0SzYzUU5jSldqcw?oc=5\" target=\"_blank\">'거래처 1곳' 납품업체"
     },
     {
       "category": "news",
       "source": "구글뉴스 · 공정거래위원회 유통",
-      "title": "대형 유통업체 판매수수료율 하락…중소·대기업 격차는 확대 - KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NaHBheEdMS3RudjExUUQzeU5LLVRWdXRpLVRPUXdnMW85N2lyZ0JWcG8zb29uREZMMWZWUzNULVNZaVpVZnhaOFU0R2d1N2dzM2YwcVdJOW55eHg5MXNLZU5ZQlRKQkROdjhfczB3RFotQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 01:00:02 GMT",
+      "title": "온라인 쇼핑몰 한 곳에만 납품한 업체 47.1% ‘불공정행위’ 경험 - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOQ2gzeWxRSVY2ZG41TE1ETW05a0tVM1hBRlhqVExnRWNZeTZfVjFrT0FtbGVJZEppRXVKU2d1bkhsZ1JKdXMzc0FYNFB4QWxpaWFCOFFROUtraUJ3cWk1NmhXLVBnVzBJeHVWT0dpY015SlF1cDNsNy0xU3duZHFOQWYyOWI2YV9WR0xBMnhzTXhHaGVESFRoX2g3WUttZEdwM1lneWYzME1QRVZpUEVzQ3l2MDlqNElOdlFZZElyZ1h2cU5STlo0dFlNaG9BYVdKVTlzYUJpbGZwc3MtTFR4VzQ0dXBLX1d4MHJTZzdIWl9WNXVZemsyUS1CZ0RIMDg4a2lwRlpFQUhNWVQz?oc=5",
+      "published": "Thu, 31 Dec 2026 01:10:00 GMT",
       "tags": [
         "정책·통계"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9NaHBheEdMS3RudjExUUQzeU5LLVRWdXRpLVRPUXdnMW85N2lyZ0JWcG8zb29uREZMMWZWUzNULVNZaVpVZnhaOFU0R2d1N2dzM2YwcVdJOW55eHg5MXNLZU5ZQlRKQkROdjhfczB3RF"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxOQ2gzeWxRSVY2ZG41TE1ETW05a0tVM1hBRlhqVExnRWNZeTZfVjFrT0FtbGVJZEppRXVKU2d1bkhsZ1JKdXMzc0FYNFB4QWxpaWFCOFFROUtraUJ3cWk1NmhXLVBnVzBJeHVWT0dpY0"
     }
   ]
 }
